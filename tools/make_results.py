@@ -7,6 +7,7 @@ P = json.loads((ROOT / "results/pittsburgh_check.json").read_text())
 B = json.loads((ROOT / "results/band_coverage.json").read_text())
 J = json.loads((ROOT / "results/js_parity.json").read_text())
 X = json.loads((ROOT / "results/extra_checks.json").read_text())
+R2 = json.loads((ROOT / "results/round2.json").read_text())
 NB, PL, AV = X["held_out_by_neighbours"], X["pittsburgh_left_out"], X["plan_availability"]
 NAMES = {"B1": "Length ÷ 0.28 m tread (B1)", "B2": "Median count of training cities (B2)",
          "B3": "Length × training median steps per metre (B3)", "ours": "Flights"}
@@ -87,6 +88,12 @@ Flights mainly cuts the large errors (mean error); its median error is about the
 From every public stairway in a held-out city (a stand-in for where a user stands), the share with a counted stairway
 of 10+ steps within 600 m — the plan card then uses a counted value, not a filled one:
 {md(['City (held out)', 'Positions', 'Counted 10+ step stairway within 600 m (%)'], av)}
+## Where nobody counted, a plan still exists
+Same positions, a 10+ step stairway within 600 m counted only vs counted or filled by Flights:
+{md(['City (held out)', 'Counted only (%)', 'Counted or filled (%)'], [[CITY[c], f1(v['counted_only_pct']), f1(v['counted_or_filled_pct'])] for c, v in R2['plan_possible'].items()])}
+When a method says a held-out stairway has 10 or more steps, how often it really does ({R2['call_10plus']['real_10plus']:,} of
+{E['held_out']['ours']['n']:,} have 10+):
+{md(['Method', 'Said 10+', 'Right (%)', 'Real 10+ found (%)'], [[NAMES[m], str(R2['call_10plus'][m]['said_10plus']), f1(R2['call_10plus'][m]['precision_pct']), f1(R2['call_10plus'][m]['recall_pct'])] for m in ('B1', 'B3', 'ours')])}
 ## The range shown in the app
 A filled stairway is shown as a range: prediction × {s['BAND'][0]:.2f} to × {s['BAND'][1]:.2f} (20th–80th percentile of
 count ÷ prediction in training-city cross-validation). On held-out cities the counted value fell inside that range for
@@ -112,6 +119,9 @@ the largest relative difference was {J['worst_rel_diff']:.1e} and {J['same_round
 ## Dropped
 - Height from a 90 m elevation model (dropped at design time, not run): one cell is larger than a 20-step stairway, so
   Flights claims step counts only and shows height as a range (risers 0.10–0.18 m, ADA 504.2).
+- Switching to B3 when Flights predicts a long stairway (thresholds 20–100 steps): training-city cross-validation mean
+  error rose at every threshold ({', '.join(f"{k}: {v['MAPE']:.1f} %" for k, v in R2['threshold_cv'].items())}), so it was
+  never applied to the held-out cities.
 - Neighbour radii of 400 m and 800 m: no better than 200 m in training-city cross-validation (table above).
 """
 (ROOT / "results/RESULTS.md").write_text(text)
@@ -144,9 +154,9 @@ td,th{{border:1px solid #ccc;padding:4px 8px;text-align:right}}td:first-child,th
 <p>Held out: Boston, New York, Seattle, Lisbon, Seoul and Wellington — {E['held_out']['ours']['n']:,} public stairways whose steps a mapper counted on site, never used to fit Flights. <a href="index.html">Back to the map</a></p>
 <h2>Mean absolute % error, held-out cities</h2>{bars(E['held_out'])}
 {ht(H, ho)}
-<h2>City of Pittsburgh's own count, on stairways with no count in OpenStreetMap ({P['matched_osm_untagged']})</h2>{ht(H, pg)}
+<h2>City of Pittsburgh's own count, Pittsburgh left out of training ({PL['n']} stairways with no count in OpenStreetMap)</h2>{ht(H, pl)}
 <p>Where a mapper and the city both counted ({P['matched_osm_tagged']} stairways), the counts were within ±20 % for {nf['within20']:.0f} %.</p>
-<h2>Same check, Pittsburgh left out of training</h2>{ht(H, pl)}
+<h2>Where nobody counted, a plan still exists</h2>{ht(['City (held out)', 'Counted 10+ stairway within 600 m (%)', 'Counted or filled (%)'], [[CITY[c], f1(v['counted_only_pct']), f1(v['counted_or_filled_pct'])] for c, v in R2['plan_possible'].items()])}
 <h2>Held-out stairways of 10+ counted steps (plan size)</h2>{ht(H, t10)}
 <h2>Held-out stairways with fewer than 3 counted neighbours ({NB['share_lt3_in_untagged']:.0f} % of what the app fills)</h2>{ht(H, lt3)}
 <h2>Per held-out city</h2>{ht(pch, pc)}

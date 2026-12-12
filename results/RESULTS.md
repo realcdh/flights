@@ -107,6 +107,25 @@ of 10+ steps within 600 m — the plan card then uses a counted value, not a fil
 | Seoul | 3074 | 22.2 |
 | Wellington | 716 | 91.2 |
 
+## Where nobody counted, a plan still exists
+Same positions, a 10+ step stairway within 600 m counted only vs counted or filled by Flights:
+| City (held out) | Counted only (%) | Counted or filled (%) |
+|---|---|---|
+| Boston | 79.4 | 97.8 |
+| New York | 78.9 | 95.4 |
+| Seattle | 85.6 | 98.6 |
+| Lisbon | 74.1 | 100.0 |
+| Seoul | 22.2 | 99.8 |
+| Wellington | 91.2 | 99.0 |
+
+When a method says a held-out stairway has 10 or more steps, how often it really does (1,360 of
+2,802 have 10+):
+| Method | Said 10+ | Right (%) | Real 10+ found (%) |
+|---|---|---|---|
+| Length ÷ 0.28 m tread (B1) | 2195 | 60.9 | 98.3 |
+| Length × training median steps per metre (B3) | 1452 | 76.7 | 81.8 |
+| Flights | 1441 | 79.1 | 83.8 |
+
 ## The range shown in the app
 A filled stairway is shown as a range: prediction × 0.65 to × 1.56 (20th–80th percentile of
 count ÷ prediction in training-city cross-validation). On held-out cities the counted value fell inside that range for
@@ -177,4 +196,7 @@ the largest relative difference was 2.2e-16 and 1,076 of 1,076 rounded counts we
 ## Dropped
 - Height from a 90 m elevation model (dropped at design time, not run): one cell is larger than a 20-step stairway, so
   Flights claims step counts only and shows height as a range (risers 0.10–0.18 m, ADA 504.2).
+- Switching to B3 when Flights predicts a long stairway (thresholds 20–100 steps): training-city cross-validation mean
+  error rose at every threshold (20: 61.7 %, 30: 58.7 %, 40: 57.4 %, 60: 56.2 %, 100: 55.2 %, inf: 53.5 %), so it was
+  never applied to the held-out cities.
 - Neighbour radii of 400 m and 800 m: no better than 200 m in training-city cross-validation (table above).

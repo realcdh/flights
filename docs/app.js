@@ -42,7 +42,7 @@
       const up = laps * s.steps, vlo = Math.round(up * RISER[0]), vhi = Math.round(up * RISER[1]);
       $("plan").hidden = false;
       $("plancard").innerHTML = `<div class="card"><div class="big">${laps} × ${s.name || "the blue stairway"}</div>` +
-        `<div>${stepsText(s)} per ascent, ${Math.round(s.d)} m from you</div>` +
+        `<div>${stepsText(s)} per ascent (${s.filled ? "filled by Flights" : "counted on site"}), ${Math.round(s.d)} m from you</div>` +
         `<div>${up.toLocaleString()} steps up in about ${mins} min of climbing at ${PACE} steps/min (walking down not counted)</div>` +
         `<div>roughly ${vlo}–${vhi} m of height gained</div></div>`;
       planLine = L.polyline(s.g, { color: "#0a58ca", weight: 9, opacity: 0.85 }).addTo(layer);
