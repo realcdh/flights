@@ -17,15 +17,15 @@ try:
         base = f"http://127.0.0.1:{port}/"
         shots = [("screenshot_1.png", "index.html?city=boston", None),
                  ("screenshot_2.png", "index.html?city=new_york", "filled"),
-                 ("screenshot_3.png", "index.html?city=seattle", "week7"),
+                 ("screenshot_3.png", "index.html?city=seattle", "mins30"),
                  ("screenshot_4.png", "results.html", None)]
         for name, url, act in shots:
             pg.goto(base + url, wait_until="networkidle"); time.sleep(2.5)
             if act == "filled":
                 pg.evaluate("""() => document.getElementById('plancard').click()""")
                 time.sleep(3)
-            if act == "week7":
-                pg.evaluate("""() => { const m = document.getElementById("week"); m.value = 7; m.dispatchEvent(new Event('input')); }""")
+            if act == "mins30":
+                pg.evaluate("""() => { const m = document.getElementById('mins'); m.value = 20; m.dispatchEvent(new Event('input')); }""")
                 time.sleep(1)
             pg.screenshot(path=str(OUT / name))
             print("saved", name, flush=True)

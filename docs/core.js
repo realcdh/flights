@@ -43,10 +43,5 @@
     }
     return stairs;
   }
-  // 8-week plan, Boreham et al. 2005: one 199-step ascent a day in week 1, five in weeks 7 and 8, five days a week.
-  // The abstract does not give weeks 2-6; here they step up evenly.
-  const TRIAL_ASCENTS = [1, 2, 2, 3, 3, 4, 5, 5], TRIAL_STEPS = 199;
-  const planTarget = (week) => TRIAL_ASCENTS[week - 1] * TRIAL_STEPS;
-  const planClimbs = (target, steps) => Math.max(1, Math.round(target / steps));
-  root.FlightsCore = { hav, excluded, toStairs, fill, planTarget, planClimbs, TRIAL_ASCENTS };
+  root.FlightsCore = { hav, excluded, toStairs, fill };
 })(typeof window !== "undefined" ? window : globalThis);

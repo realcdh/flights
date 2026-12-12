@@ -126,19 +126,6 @@ When a method says a held-out stairway has 10 or more steps, how often it really
 | Length × training median steps per metre (B3) | 1452 | 76.7 | 81.8 |
 | Flights | 1441 | 79.1 | 83.8 |
 
-## The plan's dose where nobody counted
-The plan card sets climbs a day from Boreham et al. 2005 (one 199-step ascent a day in week 1, five in weeks 7–8). Here every count
-in the held-out cities is hidden, the plan picks the biggest stairway within 600 m by each estimate, and the steps really climbed
-(climbs × counted steps) are compared with the target:
-| Plan picks by | Week | Places | Dose within ±20 % (%) | Under 80 % (%) | Over 120 % (%) | Median share of dose |
-|---|---|---|---|---|---|---|
-| Counted steps | 1 (199 steps) | 2644 | 92.6 | 4.7 | 2.7 | 1.01 |
-| Counted steps | 7–8 (995 steps) | 2644 | 100.0 | 0.0 | 0.0 | 1.00 |
-| Flights (counts hidden) | 1 (199 steps) | 2657 | 23.5 | 39.0 | 37.4 | 0.94 |
-| Flights (counts hidden) | 7–8 (995 steps) | 2657 | 25.3 | 38.5 | 36.2 | 0.91 |
-| Length × training rate (counts hidden) | 1 (199 steps) | 2686 | 30.7 | 55.4 | 13.8 | 0.70 |
-| Length × training rate (counts hidden) | 7–8 (995 steps) | 2686 | 28.0 | 59.6 | 12.4 | 0.68 |
-
 ## The range shown in the app
 A filled stairway is shown as a range: prediction × 0.65 to × 1.56 (20th–80th percentile of
 count ÷ prediction in training-city cross-validation). On held-out cities the counted value fell inside that range for

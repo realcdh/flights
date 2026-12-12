@@ -10,7 +10,7 @@
 <body>
 <header>
   <h1>Flights</h1>
-  <p class="tag">Step counts for the public stairs near you, as an 8-week climbing plan.</p>
+  <p class="tag">Step counts for the public stairs near you, as a 10-minute climb.</p>
   <form id="search">
     <input id="q" type="text" placeholder="City or place (e.g. Boston Common)" autocomplete="off">
     <button type="submit">Find stairs</button>
@@ -23,14 +23,14 @@
   <aside id="panel">
     <div id="status">Search a place, use your location, or click the map.</div>
     <section id="plan" hidden>
-      <h2>Your plan, week <span id="planweek">1</span> of 8</h2>
+      <h2>Your <span id="planmins">10</span>-minute plan</h2>
       <div id="plancard"></div>
-      <label>Week <input id="week" type="range" min="1" max="8" step="1" value="1"> <span id="weekv">1</span></label>
+      <label>Minutes <input id="mins" type="range" min="5" max="30" step="5" value="10"> <span id="minsv">10</span></label>
     </section>
     <section id="list"></section>
     <p class="legend"><span class="sw counted"></span> counted on site by a mapper <span class="sw filled"></span> filled by Flights (shown as a range)</p>
     <p class="note">Climb at a pace that suits your body. Flights gives step counts, not medical advice. Stairs marked private, indoor, underground or escalators are left out.</p>
-    <p class="note small">Stairs and map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Plan (one 199-step ascent a day in week 1, five in weeks 7–8, 5 days a week, 90 steps a minute) from Boreham et al., Br J Sports Med 2005; weeks 2–6 step up evenly. <a href="https://github.com/realcdh/flights">Source</a> · <a href="results.html">How accurate is it?</a></p>
+    <p class="note small">Stairs and map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Pace of 90 steps a minute from Boreham et al., Br J Sports Med 2005. <a href="https://github.com/realcdh/flights">Source</a> · <a href="results.html">How accurate is it?</a></p>
   </aside>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>

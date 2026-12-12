@@ -28,7 +28,7 @@
     render();
   }
   function render() {
-    const week = +$("week").value; $("weekv").textContent = week; $("planweek").textContent = week;
+    const mins = +$("mins").value; $("minsv").textContent = mins; $("planmins").textContent = mins;
     const total = current.reduce((a, s) => a + s.steps, 0), counted = current.filter((s) => !s.filled).length;
     $("status").textContent = current.length
       ? `${current.length} public stairways within 1 km · ${counted} counted on site, ${current.length - counted} filled · ${total.toLocaleString()} steps in all`
@@ -38,15 +38,13 @@
       .sort((a, b) => (a.filled - b.filled) || (b.steps - a.steps) || (a.d - b.d));
     if (planLine) { layer.removeLayer(planLine); planLine = null; }
     if (!near.length) { $("plan").hidden = true; } else {
-      const s = near[0], target = FlightsCore.planTarget(week), laps = FlightsCore.planClimbs(target, s.steps);
+      const s = near[0], budget = mins * PACE, laps = Math.max(1, Math.floor(budget / s.steps));
       const up = laps * s.steps, vlo = Math.round(up * RISER[0]), vhi = Math.round(up * RISER[1]);
-      const n = FlightsCore.TRIAL_ASCENTS[week - 1];
       $("plan").hidden = false;
-      $("plancard").innerHTML = `<div class="card"><div class="big">${laps} × ${s.name || "the blue stairway"} a day</div>` +
+      $("plancard").innerHTML = `<div class="card"><div class="big">${laps} × ${s.name || "the blue stairway"}</div>` +
         `<div>${stepsText(s)} per ascent (${s.filled ? "filled by Flights" : "counted on site"}), ${Math.round(s.d)} m from you</div>` +
-        `<div>Week ${week} target: ${n} × 199 = ${target.toLocaleString()} steps up a day, 5 days a week, at ${PACE} steps/min (walking down not counted)</div>` +
-        `<div>${up.toLocaleString()} steps, about ${Math.max(1, Math.round(up / PACE))} min of climbing · roughly ${vlo}–${vhi} m of height</div>` +
-        (s.filled ? `<div class="small">Filled count: the real dose may differ. Counting the steps once fixes it.</div>` : "") + `</div>`;
+        `<div>${up.toLocaleString()} steps up in about ${mins} min of climbing at ${PACE} steps/min (walking down not counted)</div>` +
+        `<div>roughly ${vlo}–${vhi} m of height gained</div></div>`;
       planLine = L.polyline(s.g, { color: "#0a58ca", weight: 9, opacity: 0.85 }).addTo(layer);
       $("plancard").onclick = () => map.fitBounds(L.polyline(s.g).getBounds(), { maxZoom: 18 });
     }
@@ -79,7 +77,7 @@
   $("here").onclick = () => navigator.geolocation.getCurrentPosition((p) => loadAt(p.coords.latitude, p.coords.longitude),
     () => { $("status").textContent = "Location not shared — search a place instead."; });
   map.on("click", (e) => loadAt(e.latlng.lat, e.latlng.lng));
-  $("week").oninput = render;
+  $("mins").oninput = render;
   for (const a of document.querySelectorAll("#quick a")) a.onclick = (e) => { e.preventDefault(); loadCity(a.dataset.city); };
   const start = new URLSearchParams(location.search).get("city"); loadCity(CITY[start] ? start : "boston");
 })();
