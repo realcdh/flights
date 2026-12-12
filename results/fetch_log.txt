@@ -1,0 +1,62 @@
+boston: 1411 ways, 559 with step_count
+new_york retry 0 HTTP Error 502: Bad Gateway
+new_york: 2837 ways, 779 with step_count
+seattle: 2540 ways, 808 with step_count
+san_francisco retry 0 HTTP Error 502: Bad Gateway
+san_francisco retry 1 HTTP Error 504: Gateway Timeout
+boston: 1411 ways, 559 with step_count
+new_york: 2837 ways, 779 with step_count
+seattle: 2540 ways, 808 with step_count
+san_francisco: 2662 ways, 811 with step_count
+pittsburgh: 1656 ways, 399 with step_count
+cincinnati: 998 ways, 62 with step_count
+los_angeles retry 0 HTTP Error 502: Bad Gateway
+los_angeles retry 1 Expecting value: line 1 column 1 (char 0)
+los_angeles: 729 ways, 57 with step_count
+portland retry 0 HTTP Error 502: Bad Gateway
+portland retry 1 Expecting value: line 1 column 1 (char 0)
+portland: 807 ways, 232 with step_count
+lisbon: 3725 ways, 589 with step_count
+porto retry 0 HTTP Error 502: Bad Gateway
+porto: 1733 ways, 374 with step_count
+genoa retry 0 HTTP Error 502: Bad Gateway
+genoa retry 1 Expecting value: line 1 column 1 (char 0)
+genoa retry 2 HTTP Error 504: Gateway Time-out
+genoa retry 3 HTTP Error 502: Bad Gateway
+genoa retry 4 Expecting value: line 1 column 1 (char 0)
+genoa retry 5 HTTP Error 504: Gateway Time-out
+failed genoa
+--- restart 2
+boston: 1411 ways, 559 with step_count
+new_york: 2837 ways, 779 with step_count
+seattle: 2540 ways, 808 with step_count
+san_francisco: 2662 ways, 811 with step_count
+pittsburgh: 1656 ways, 399 with step_count
+cincinnati: 998 ways, 62 with step_count
+los_angeles: 729 ways, 57 with step_count
+portland: 807 ways, 232 with step_count
+lisbon: 3725 ways, 589 with step_count
+porto: 1733 ways, 374 with step_count
+genoa: 2477 ways, 404 with step_count
+naples: 1216 ways, 163 with step_count
+barcelona retry 0 HTTP Error 502: Bad Gateway
+barcelona retry 1 Expecting value: line 1 column 1 (char 0)
+barcelona: 4870 ways, 932 with step_count
+edinburgh retry 0 HTTP Error 502: Bad Gateway
+edinburgh retry 1 Expecting value: line 1 column 1 (char 0)
+edinburgh: 2205 ways, 992 with step_count
+prague: 4467 ways, 2476 with step_count
+vienna: 3895 ways, 2013 with step_count
+seoul retry 0 HTTP Error 502: Bad Gateway
+seoul retry 1 Expecting value: line 1 column 1 (char 0)
+seoul: 3283 ways, 104 with step_count
+busan retry 0 HTTP Error 502: Bad Gateway
+busan retry 1 Expecting value: line 1 column 1 (char 0)
+busan: 268 ways, 14 with step_count
+hong_kong retry 0 HTTP Error 502: Bad Gateway
+hong_kong retry 1 Expecting value: line 1 column 1 (char 0)
+hong_kong retry 2 HTTP Error 504: Gateway Time-out
+hong_kong retry 3 HTTP Error 504: Gateway Timeout
+hong_kong retry 4 Expecting value: line 1 column 1 (char 0)
+hong_kong: 2749 ways, 210 with step_count
+wellington: 775 ways, 225 with step_count

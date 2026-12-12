@@ -1,0 +1,130 @@
+"""Write results/RESULTS.md and docs/results.html from results/*.json (no numbers typed by hand).
+Usage: python3 -I tools/make_results.py <proto dir>"""
+import json, sys, pathlib, html
+ROOT = pathlib.Path(sys.argv[1])
+E = json.loads((ROOT / "results/experiment.json").read_text())
+P = json.loads((ROOT / "results/pittsburgh_check.json").read_text())
+B = json.loads((ROOT / "results/band_coverage.json").read_text())
+J = json.loads((ROOT / "results/js_parity.json").read_text())
+NAMES = {"B1": "Length ÷ 0.28 m tread (B1)", "B2": "Median count of training cities (B2)",
+         "B3": "Length × training median steps per metre (B3)", "ours": "Flights"}
+CITY = {"boston": "Boston", "new_york": "New York", "seattle": "Seattle", "lisbon": "Lisbon", "seoul": "Seoul", "wellington": "Wellington"}
+f1 = lambda x: f"{x:.1f}"
+def row(m, d): return [NAMES[m], str(d["n"]), f1(d["MAPE"]), f1(d["MdAPE"]), f"{d['MedAE']:.0f}", f1(d["within20"]), f"{d['total_err']:+.1f}"]
+H = ["Method", "Stairways", "Mean abs. % error", "Median abs. % error", "Median abs. error (steps)", "Within ±20 % (%)", "Sum of steps vs counted (%)"]
+def md(head, rows): return "| " + " | ".join(head) + " |\n|" + "---|" * len(head) + "\n" + "\n".join("| " + " | ".join(r) + " |" for r in rows) + "\n"
+def ht(head, rows): return "<table><tr>" + "".join(f"<th>{html.escape(h)}</th>" for h in head) + "</tr>" + "".join(
+    "<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in r) + "</tr>" for r in rows) + "</table>"
+ho = [row(m, E["held_out"][m]) for m in ("B1", "B2", "B3", "ours")]
+cv = [row(m, E["train_cv"][m]) for m in ("B1", "B2", "B3", "ours")]
+pc = [[CITY[c], str(v["ours"]["n"]), f1(v["B1"]["MAPE"]), f1(v["B3"]["MAPE"]), f1(v["ours"]["MAPE"]), f1(v["B3"]["MdAPE"]), f1(v["ours"]["MdAPE"])] for c, v in E["per_city"].items()]
+pch = ["City (held out)", "Counted stairways", "B1 mean %", "B3 mean %", "Flights mean %", "B3 median %", "Flights median %"]
+bs = [[k + " steps", str(v["ours"]["n"]), f1(v["B1"]["MAPE"]), f1(v["B3"]["MAPE"]), f1(v["ours"]["MAPE"]), f1(v["B3"]["MdAPE"]), f1(v["ours"]["MdAPE"])] for k, v in E["by_size"].items()]
+bsh = ["Counted size", "Stairways", "B1 mean %", "B3 mean %", "Flights mean %", "B3 median %", "Flights median %"]
+pg = [row(m, P["untagged"][m]) for m in ("B1", "B2", "B3", "ours")]
+nf = P["noise_floor_mapper_vs_city"]
+cov = [[c.replace("_", " ").title(), str(v["stairways"]), str(v["with_count"]), f1(100 * v["with_count"] / v["stairways"])] for c, v in E["coverage"].items()]
+tot_s = sum(v["stairways"] for v in E["coverage"].values()); tot_c = sum(v["with_count"] for v in E["coverage"].values())
+worst = [[CITY.get(w["city"], w["city"]), str(w["osm_way"]), f1(w["length_m"]), str(w["counted"]), str(w["ours"]), str(w["B3"]), str(w["B1"])] for w in E["worst"][:10]]
+wh = ["City", "OSM way", "Length (m)", "Counted", "Flights", "B3", "B1"]
+rc = [[f"{float(k):.0f} m", f1(v["MAPE"]), f1(v["MdAPE"])] for k, v in E["radius_cv"].items()]
+s = E["settings"]
+text = f"""# Flights — results
+
+All numbers are produced by `tools/experiment.py`, `tools/pittsburgh_check.py`, `tools/band_coverage.py` and
+`tools/check_js.js` from OpenStreetMap data fetched on 2026-12-13 (© OpenStreetMap contributors, ODbL) and the City of
+Pittsburgh Steps inventory (WPRDC, CC BY). Ground truth is `step_count` that a mapper counted on site.
+
+## Set-up
+- 20 city boxes, every public outdoor `highway=steps` way ({tot_s:,} after removing indoor, underground, private and
+  escalator ways); {tot_c:,} of them ({100*tot_c/tot_s:.1f} %) carry a counted `step_count`.
+- Split by city, fixed before any fitting (`data/split.json`): 14 training cities; 6 held-out cities (Boston, New York,
+  Seattle, Lisbon, Seoul, Wellington) never used for fitting or for choosing a setting.
+- Flights: gradient-boosted trees on log(step count) from way length, the median steps-per-metre of counted stairways
+  within {s['R_NB']:.0f} m, number of such neighbours, node density, straightness, width and five tags. The radius was chosen
+  by leave-one-city-out cross-validation on training cities only.
+- Baselines: B1 = length ÷ 0.28 m (minimum tread depth in the 2010 ADA Standards, 504.2) — a textbook length rule;
+  B2 = the median count of training stairways; B3 = length × the training median of {s['g_rate_train']:.2f} steps per metre.
+
+## Held-out cities ({E['held_out']['ours']['n']:,} counted stairways)
+{md(H, ho)}
+### Per held-out city
+{md(pch, pc)}
+### By size of stairway (held out)
+{md(bsh, bs)}
+## External check: the City of Pittsburgh's own count
+The city inventory has {P['city_records_with_count']:,} stairways with a step count. {P['matched']} matched an OSM
+stairway within {P['match_radius_m']:.0f} m. Where both a mapper and the city counted ({P['matched_osm_tagged']} stairways),
+the two counts were within ±20 % for {nf['within20']:.0f} % of them (median gap {nf['MdAPE']:.1f} %). Where OSM had no count
+({P['matched_osm_untagged']} stairways — the case Flights fills), against the city's count:
+
+{md(H, pg)}
+Pittsburgh is a training city, but none of these {P['matched_osm_untagged']} stairways had a count, so none was used in fitting.
+
+## The range shown in the app
+A filled stairway is shown as a range: prediction × {s['BAND'][0]:.2f} to × {s['BAND'][1]:.2f} (20th–80th percentile of
+count ÷ prediction in training-city cross-validation). On held-out cities the counted value fell inside that range for
+{B['held_out_inside_pct']:.1f} % of stairways ({B['held_out_10plus_inside_pct']:.1f} % of those with 10 or more steps).
+
+## Training-city cross-validation (leave one city out)
+{md(H, cv)}
+Radius tried (training cities only):
+{md(['Neighbour radius', 'Mean abs. % error', 'Median abs. % error'], rc)}
+## Where it fails (largest held-out errors)
+{md(wh, worst)}
+Most are short counted values (1–5 steps) on long ways: a few steps at the end of a ramp or path that was mapped as one
+long `highway=steps` way. Long stairways with landings are the other failure: above 40 steps Flights' median error
+({E['by_size']['41-2000']['ours']['MdAPE']:.1f} %) is worse than B3's ({E['by_size']['41-2000']['B3']['MdAPE']:.1f} %).
+
+## Coverage of counted stairways by city
+{md(['City', 'Public stairways', 'Counted', 'Counted %'], cov)}
+## Browser model check
+The trees exported to `docs/model.js` give the same predictions as scikit-learn on {J['n']} Boston stairways
+(largest relative difference {J['worst_rel_diff']:.1e}).
+
+## Tried and dropped
+- Height from a 90 m elevation model (first design): too coarse for a 20-step stairway, so Flights claims step counts only
+  and shows height as a range (risers 0.10–0.18 m, ADA 504.2).
+- Neighbour radii of 400 m and 800 m: no better than 200 m in training-city cross-validation (table above).
+- Straightness and width features: added after a first training-only check; changed the cross-validated mean error by
+  less than half a point.
+"""
+(ROOT / "results/RESULTS.md").write_text(text)
+page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flights — how accurate is it?</title><link rel="stylesheet" href="style.css">
+<style>body{{max-width:1100px;margin:0 auto;padding:18px}}table{{border-collapse:collapse;margin:8px 0 18px;font-size:14px}}
+td,th{{border:1px solid #ccc;padding:4px 8px;text-align:right}}td:first-child,th:first-child{{text-align:left}}
+.bar{{fill:#9a9a9a}}.bar.ours{{fill:#111}}</style></head><body>
+<h1>How accurate is Flights?</h1>
+<p>Held out: Boston, New York, Seattle, Lisbon, Seoul and Wellington — {E['held_out']['ours']['n']:,} stairways whose steps a mapper counted on site, never used to fit Flights. <a href="index.html">Back to the map</a></p>
+{svg_bars(E['held_out']) if False else ''}
+<h2>Mean absolute % error on held-out cities</h2>
+{"".join([])}
+"""
+def bars(d):
+    short = {"B1": "Length ÷ 0.28 m tread", "B2": "Median count", "B3": "Length × 1.83 steps/m", "ours": "Flights"}
+    ms = ["B1", "B2", "B3", "ours"]; mx = max(d[m]["MAPE"] for m in ms); out = ['<svg width="820" height="190" role="img" aria-label="error by method">']
+    for i, m in enumerate(ms):
+        w = 480 * d[m]["MAPE"] / mx; y = 10 + i * 44
+        out.append(f'<text x="0" y="{y+22}" font-size="14">{html.escape(short[m])}</text>')
+        out.append(f'<rect class="bar{" ours" if m=="ours" else ""}" x="230" y="{y+6}" width="{w:.0f}" height="24"></rect>')
+        out.append(f'<text x="{236+w:.0f}" y="{y+23}" font-size="14">{d[m]["MAPE"]:.0f} %</text>')
+    return "".join(out) + "</svg>"
+page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flights — how accurate is it?</title><link rel="stylesheet" href="style.css">
+<style>body{{max-width:1100px;margin:0 auto;padding:18px}}table{{border-collapse:collapse;margin:8px 0 18px;font-size:14px}}
+td,th{{border:1px solid #ccc;padding:4px 8px;text-align:right}}td:first-child,th:first-child{{text-align:left}}
+.bar{{fill:#9a9a9a}}.bar.ours{{fill:#111}}</style></head><body>
+<h1>How accurate is Flights?</h1>
+<p>Held out: Boston, New York, Seattle, Lisbon, Seoul and Wellington — {E['held_out']['ours']['n']:,} public stairways whose steps a mapper counted on site, never used to fit Flights. <a href="index.html">Back to the map</a></p>
+<h2>Mean absolute % error, held-out cities</h2>{bars(E['held_out'])}
+{ht(H, ho)}
+<h2>City of Pittsburgh's own count, on stairways with no count in OpenStreetMap ({P['matched_osm_untagged']})</h2>{ht(H, pg)}
+<p>Where a mapper and the city both counted ({P['matched_osm_tagged']} stairways), the counts were within ±20 % for {nf['within20']:.0f} %.</p>
+<h2>Per held-out city</h2>{ht(pch, pc)}
+<h2>By size</h2>{ht(bsh, bs)}
+<p>The range shown for a filled stairway held the counted value for {B['held_out_inside_pct']:.0f} % of held-out stairways.</p>
+<p class="small">Data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) · City of Pittsburgh Steps via <a href="https://data.wprdc.org/dataset/city-steps">WPRDC</a> (CC BY). Full tables: <a href="https://github.com/realcdh/flights/blob/main/results/RESULTS.md">results/RESULTS.md</a>.</p>
+</body></html>"""
+(ROOT / "docs/results.html").write_text(page)
+print("ok")

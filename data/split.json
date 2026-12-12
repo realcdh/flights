@@ -1,0 +1,4 @@
+{"fixed_at": "2026-12-13, before any model was fitted",
+ "held_out": ["boston", "new_york", "seattle", "lisbon", "seoul", "wellington"],
+ "why_held_out": "the three organiser cities (site: Boston, New York, Seattle areas) plus one hilly European, one Asian and one Oceanian city; never used for fitting or choosing settings",
+ "train": ["san_francisco", "pittsburgh", "cincinnati", "los_angeles", "portland", "porto", "genoa", "naples", "barcelona", "edinburgh", "prague", "vienna", "busan", "hong_kong"]}

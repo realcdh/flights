@@ -1,0 +1,5402 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-12T21:40:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 76287926,
+  "bounds": {
+    "minlat": 35.0991185,
+    "minlon": 129.0334872,
+    "maxlat": 35.0994899,
+    "maxlon": 129.0335262
+  },
+  "geometry": [
+    { "lat": 35.0991185, "lon": 129.0335262 },
+    { "lat": 35.0992760, "lon": 129.0335192 },
+    { "lat": 35.0994899, "lon": 129.0334872 }
+  ],
+  "tags": {
+    "conveying": "forward",
+    "covered": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "name": "광복로77번길",
+    "name:en": "Gwangbok-ro 77beon-gil",
+    "name:ko": "광복로77번길",
+    "surface": "concrete:plates"
+  }
+},
+{
+  "type": "way",
+  "id": 76287927,
+  "bounds": {
+    "minlat": 35.1006855,
+    "minlon": 129.0332463,
+    "maxlat": 35.1008791,
+    "maxlon": 129.0338468
+  },
+  "geometry": [
+    { "lat": 35.1008791, "lon": 129.0338468 },
+    { "lat": 35.1007908, "lon": 129.0335172 },
+    { "lat": 35.1006855, "lon": 129.0332463 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "no",
+    "ramp": "no",
+    "step_count": "118",
+    "surface": "paving_stones",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 165348352,
+  "bounds": {
+    "minlat": 35.1171223,
+    "minlon": 129.0440449,
+    "maxlat": 35.1172364,
+    "maxlon": 129.0441227
+  },
+  "geometry": [
+    { "lat": 35.1171223, "lon": 129.0440449 },
+    { "lat": 35.1172364, "lon": 129.0441227 }
+  ],
+  "tags": {
+    "bridge": "viaduct",
+    "highway": "steps",
+    "layer": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 165348355,
+  "bounds": {
+    "minlat": 35.1148794,
+    "minlon": 129.0429810,
+    "maxlat": 35.1149656,
+    "maxlon": 129.0430678
+  },
+  "geometry": [
+    { "lat": 35.1148794, "lon": 129.0430128 },
+    { "lat": 35.1149575, "lon": 129.0430678 },
+    { "lat": 35.1149656, "lon": 129.0430284 },
+    { "lat": 35.1149108, "lon": 129.0429962 },
+    { "lat": 35.1149100, "lon": 129.0429810 }
+  ],
+  "tags": {
+    "bridge": "viaduct",
+    "highway": "steps",
+    "layer": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 165348368,
+  "bounds": {
+    "minlat": 35.1172700,
+    "minlon": 129.0435989,
+    "maxlat": 35.1173856,
+    "maxlon": 129.0436748
+  },
+  "geometry": [
+    { "lat": 35.1173856, "lon": 129.0436748 },
+    { "lat": 35.1172700, "lon": 129.0435989 }
+  ],
+  "tags": {
+    "bridge": "viaduct",
+    "highway": "steps",
+    "layer": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 174901335,
+  "bounds": {
+    "minlat": 35.0995526,
+    "minlon": 129.0343782,
+    "maxlat": 35.0997594,
+    "maxlon": 129.0346125
+  },
+  "geometry": [
+    { "lat": 35.0995526, "lon": 129.0346125 },
+    { "lat": 35.0997594, "lon": 129.0343782 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "대청로126번길",
+    "name:en": "Daecheong-ro 126beon-gil",
+    "name:ko": "대청로126번길"
+  }
+},
+{
+  "type": "way",
+  "id": 239481832,
+  "bounds": {
+    "minlat": 35.0985281,
+    "minlon": 129.0334516,
+    "maxlat": 35.0991185,
+    "maxlon": 129.0335395
+  },
+  "geometry": [
+    { "lat": 35.0991185, "lon": 129.0335262 },
+    { "lat": 35.0989334, "lon": 129.0335395 },
+    { "lat": 35.0985281, "lon": 129.0334516 }
+  ],
+  "tags": {
+    "conveying": "forward",
+    "highway": "steps",
+    "incline": "up",
+    "name": "광복로77번길",
+    "name:en": "Gwangbok-ro 77beon-gil",
+    "name:ko": "광복로77번길",
+    "surface": "concrete:plates"
+  }
+},
+{
+  "type": "way",
+  "id": 239482323,
+  "bounds": {
+    "minlat": 35.0963526,
+    "minlon": 129.0359580,
+    "maxlat": 35.0965840,
+    "maxlon": 129.0360107
+  },
+  "geometry": [
+    { "lat": 35.0963526, "lon": 129.0360107 },
+    { "lat": 35.0965840, "lon": 129.0359580 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 243718845,
+  "bounds": {
+    "minlat": 35.0958586,
+    "minlon": 129.0642081,
+    "maxlat": 35.0958995,
+    "maxlon": 129.0642313
+  },
+  "geometry": [
+    { "lat": 35.0958995, "lon": 129.0642313 },
+    { "lat": 35.0958586, "lon": 129.0642081 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "image,2013-09;Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 243769226,
+  "bounds": {
+    "minlat": 35.0981524,
+    "minlon": 129.0377634,
+    "maxlat": 35.0981722,
+    "maxlon": 129.0377880
+  },
+  "geometry": [
+    { "lat": 35.0981524, "lon": 129.0377634 },
+    { "lat": 35.0981722, "lon": 129.0377880 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "lit": "yes",
+    "name": "부산대교 출입로",
+    "source": "image,2013-09;Bing",
+    "surface": "concrete",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 243774861,
+  "bounds": {
+    "minlat": 35.1114060,
+    "minlon": 129.0415719,
+    "maxlat": 35.1116884,
+    "maxlon": 129.0417395
+  },
+  "geometry": [
+    { "lat": 35.1116884, "lon": 129.0417395 },
+    { "lat": 35.1114060, "lon": 129.0415719 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "source": "image,2013-09;Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 244032339,
+  "bounds": {
+    "minlat": 35.1546069,
+    "minlon": 129.0370424,
+    "maxlat": 35.1546690,
+    "maxlon": 129.0372353
+  },
+  "geometry": [
+    { "lat": 35.1546690, "lon": 129.0372353 },
+    { "lat": 35.1546069, "lon": 129.0370424 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "layer": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 244032340,
+  "bounds": {
+    "minlat": 35.1550335,
+    "minlon": 129.0369664,
+    "maxlat": 35.1550452,
+    "maxlon": 129.0371237
+  },
+  "geometry": [
+    { "lat": 35.1550335, "lon": 129.0369664 },
+    { "lat": 35.1550452, "lon": 129.0371237 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "layer": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 244032342,
+  "bounds": {
+    "minlat": 35.1564436,
+    "minlon": 129.0449474,
+    "maxlat": 35.1565174,
+    "maxlon": 129.0453668
+  },
+  "geometry": [
+    { "lat": 35.1564436, "lon": 129.0449474 },
+    { "lat": 35.1564624, "lon": 129.0451362 },
+    { "lat": 35.1565174, "lon": 129.0453668 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "layer": "2",
+    "source": "image,2013-09;Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 244032344,
+  "bounds": {
+    "minlat": 35.1550484,
+    "minlon": 129.0371526,
+    "maxlat": 35.1551158,
+    "maxlon": 129.0374409
+  },
+  "geometry": [
+    { "lat": 35.1550624, "lon": 129.0371526 },
+    { "lat": 35.1550484, "lon": 129.0371564 },
+    { "lat": 35.1550864, "lon": 129.0373944 },
+    { "lat": 35.1551158, "lon": 129.0374409 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 244032345,
+  "bounds": {
+    "minlat": 35.1550452,
+    "minlon": 129.0371237,
+    "maxlat": 35.1551042,
+    "maxlon": 129.0373668
+  },
+  "geometry": [
+    { "lat": 35.1550452, "lon": 129.0371237 },
+    { "lat": 35.1550894, "lon": 129.0373668 },
+    { "lat": 35.1551042, "lon": 129.0373624 },
+    { "lat": 35.1550624, "lon": 129.0371526 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "layer": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 284556917,
+  "bounds": {
+    "minlat": 35.1644657,
+    "minlon": 129.1039780,
+    "maxlat": 35.1645514,
+    "maxlon": 129.1041258
+  },
+  "geometry": [
+    { "lat": 35.1645514, "lon": 129.1039780 },
+    { "lat": 35.1644657, "lon": 129.1041258 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 284556918,
+  "bounds": {
+    "minlat": 35.1647869,
+    "minlon": 129.1042033,
+    "maxlat": 35.1648678,
+    "maxlon": 129.1043350
+  },
+  "geometry": [
+    { "lat": 35.1648678, "lon": 129.1042033 },
+    { "lat": 35.1648101, "lon": 129.1042972 },
+    { "lat": 35.1647869, "lon": 129.1043350 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 286018811,
+  "bounds": {
+    "minlat": 35.1611346,
+    "minlon": 129.1087959,
+    "maxlat": 35.1611573,
+    "maxlon": 129.1089798
+  },
+  "geometry": [
+    { "lat": 35.1611573, "lon": 129.1087959 },
+    { "lat": 35.1611346, "lon": 129.1089798 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 382693936,
+  "bounds": {
+    "minlat": 35.0974498,
+    "minlon": 129.0109055,
+    "maxlat": 35.0974936,
+    "maxlon": 129.0109916
+  },
+  "geometry": [
+    { "lat": 35.0974498, "lon": 129.0109055 },
+    { "lat": 35.0974936, "lon": 129.0109916 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 382693937,
+  "bounds": {
+    "minlat": 35.0986042,
+    "minlon": 129.0102556,
+    "maxlat": 35.0986471,
+    "maxlon": 129.0103386
+  },
+  "geometry": [
+    { "lat": 35.0986471, "lon": 129.0103386 },
+    { "lat": 35.0986042, "lon": 129.0102556 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 382693939,
+  "bounds": {
+    "minlat": 35.0975529,
+    "minlon": 129.0108212,
+    "maxlat": 35.0975989,
+    "maxlon": 129.0109114
+  },
+  "geometry": [
+    { "lat": 35.0975529, "lon": 129.0108212 },
+    { "lat": 35.0975989, "lon": 129.0109114 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 401767063,
+  "bounds": {
+    "minlat": 35.1332403,
+    "minlon": 129.0549566,
+    "maxlat": 35.1333648,
+    "maxlon": 129.0550858
+  },
+  "geometry": [
+    { "lat": 35.1333648, "lon": 129.0550858 },
+    { "lat": 35.1332403, "lon": 129.0549566 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 401767064,
+  "bounds": {
+    "minlat": 35.1329717,
+    "minlon": 129.0552400,
+    "maxlat": 35.1331311,
+    "maxlon": 129.0553827
+  },
+  "geometry": [
+    { "lat": 35.1331311, "lon": 129.0553827 },
+    { "lat": 35.1329717, "lon": 129.0552400 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 401767300,
+  "bounds": {
+    "minlat": 35.1359697,
+    "minlon": 129.0574128,
+    "maxlat": 35.1360363,
+    "maxlon": 129.0575809
+  },
+  "geometry": [
+    { "lat": 35.1360363, "lon": 129.0574128 },
+    { "lat": 35.1359697, "lon": 129.0575809 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 401767301,
+  "bounds": {
+    "minlat": 35.1360189,
+    "minlon": 129.0569987,
+    "maxlat": 35.1361651,
+    "maxlon": 129.0570306
+  },
+  "geometry": [
+    { "lat": 35.1361651, "lon": 129.0570306 },
+    { "lat": 35.1360189, "lon": 129.0569987 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 453771374,
+  "bounds": {
+    "minlat": 35.0996387,
+    "minlon": 129.0333094,
+    "maxlat": 35.0997879,
+    "maxlon": 129.0334013
+  },
+  "geometry": [
+    { "lat": 35.0996387, "lon": 129.0334013 },
+    { "lat": 35.0997879, "lon": 129.0333094 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "ramp": "no",
+    "source": "GPS",
+    "step_count": "50",
+    "surface": "concrete:plates",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 453771375,
+  "bounds": {
+    "minlat": 35.1039134,
+    "minlon": 129.0344759,
+    "maxlat": 35.1039153,
+    "maxlon": 129.0347133
+  },
+  "geometry": [
+    { "lat": 35.1039134, "lon": 129.0347133 },
+    { "lat": 35.1039153, "lon": 129.0344759 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "40계단문화관광 테마거리",
+    "name:ko": "40계단문화관광 테마거리",
+    "ramp": "no",
+    "step_count": "40",
+    "surface": "paving_stones",
+    "wikidata": "Q3033579",
+    "wikipedia": "ko:40계단"
+  }
+},
+{
+  "type": "way",
+  "id": 458808904,
+  "bounds": {
+    "minlat": 35.1969355,
+    "minlon": 129.0510095,
+    "maxlat": 35.1972020,
+    "maxlon": 129.0514532
+  },
+  "geometry": [
+    { "lat": 35.1972020, "lon": 129.0514532 },
+    { "lat": 35.1970302, "lon": 129.0512371 },
+    { "lat": 35.1969355, "lon": 129.0510095 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 458808906,
+  "bounds": {
+    "minlat": 35.1968868,
+    "minlon": 129.0504330,
+    "maxlat": 35.1968905,
+    "maxlon": 129.0506723
+  },
+  "geometry": [
+    { "lat": 35.1968905, "lon": 129.0506723 },
+    { "lat": 35.1968868, "lon": 129.0504330 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 463037424,
+  "bounds": {
+    "minlat": 35.0777427,
+    "minlon": 129.0791403,
+    "maxlat": 35.0779589,
+    "maxlon": 129.0793828
+  },
+  "geometry": [
+    { "lat": 35.0779589, "lon": 129.0793828 },
+    { "lat": 35.0779347, "lon": 129.0793721 },
+    { "lat": 35.0777689, "lon": 129.0792274 },
+    { "lat": 35.0777427, "lon": 129.0791403 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 469369015,
+  "bounds": {
+    "minlat": 35.1376035,
+    "minlon": 128.9804739,
+    "maxlat": 35.1377964,
+    "maxlon": 128.9807056
+  },
+  "geometry": [
+    { "lat": 35.1377964, "lon": 128.9804739 },
+    { "lat": 35.1376035, "lon": 128.9807056 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "name": "109동 계단",
+    "surface": "concrete",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 469947462,
+  "bounds": {
+    "minlat": 35.1446741,
+    "minlon": 129.0103062,
+    "maxlat": 35.1447403,
+    "maxlon": 129.0104255
+  },
+  "geometry": [
+    { "lat": 35.1446741, "lon": 129.0103062 },
+    { "lat": 35.1447403, "lon": 129.0104255 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 477293030,
+  "bounds": {
+    "minlat": 35.1295417,
+    "minlon": 129.0936077,
+    "maxlat": 35.1295452,
+    "maxlon": 129.0937427
+  },
+  "geometry": [
+    { "lat": 35.1295417, "lon": 129.0937427 },
+    { "lat": 35.1295452, "lon": 129.0936077 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 479234850,
+  "bounds": {
+    "minlat": 35.1993975,
+    "minlon": 129.1061776,
+    "maxlat": 35.1996766,
+    "maxlon": 129.1064053
+  },
+  "geometry": [
+    { "lat": 35.1996766, "lon": 129.1061861 },
+    { "lat": 35.1995787, "lon": 129.1061776 },
+    { "lat": 35.1995189, "lon": 129.1061994 },
+    { "lat": 35.1994897, "lon": 129.1062944 },
+    { "lat": 35.1994509, "lon": 129.1064053 },
+    { "lat": 35.1993975, "lon": 129.1063994 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "명안로46번나길",
+    "name:en": "Myeongan-ro 46beonna-gil",
+    "name:ko": "명안로46번나길"
+  }
+},
+{
+  "type": "way",
+  "id": 482938616,
+  "bounds": {
+    "minlat": 35.0784190,
+    "minlon": 129.0200486,
+    "maxlat": 35.0785701,
+    "maxlon": 129.0202503
+  },
+  "geometry": [
+    { "lat": 35.0784190, "lon": 129.0202503 },
+    { "lat": 35.0784444, "lon": 129.0201742 },
+    { "lat": 35.0785701, "lon": 129.0200486 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 482939533,
+  "bounds": {
+    "minlat": 35.0790167,
+    "minlon": 129.0210643,
+    "maxlat": 35.0791787,
+    "maxlon": 129.0211938
+  },
+  "geometry": [
+    { "lat": 35.0790167, "lon": 129.0211938 },
+    { "lat": 35.0791787, "lon": 129.0210643 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "충무대로82번길",
+    "name:en": "Chungmu-daero 82beon-gil",
+    "name:ko": "충무대로82번길"
+  }
+},
+{
+  "type": "way",
+  "id": 489715589,
+  "bounds": {
+    "minlat": 35.1551462,
+    "minlon": 129.0423962,
+    "maxlat": 35.1554542,
+    "maxlon": 129.0425536
+  },
+  "geometry": [
+    { "lat": 35.1554542, "lon": 129.0423962 },
+    { "lat": 35.1553767, "lon": 129.0424609 },
+    { "lat": 35.1552771, "lon": 129.0425282 },
+    { "lat": 35.1552339, "lon": 129.0425536 },
+    { "lat": 35.1551462, "lon": 129.0425318 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "엄광로",
+    "name:en": "Eomgwang-ro",
+    "name:ko": "엄광로"
+  }
+},
+{
+  "type": "way",
+  "id": 489848084,
+  "bounds": {
+    "minlat": 35.1980574,
+    "minlon": 129.0502736,
+    "maxlat": 35.1981504,
+    "maxlon": 129.0504523
+  },
+  "geometry": [
+    { "lat": 35.1980598, "lon": 129.0504523 },
+    { "lat": 35.1980574, "lon": 129.0504222 },
+    { "lat": 35.1981504, "lon": 129.0504105 },
+    { "lat": 35.1981397, "lon": 129.0502736 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 489848085,
+  "bounds": {
+    "minlat": 35.1975898,
+    "minlon": 129.0503436,
+    "maxlat": 35.1975978,
+    "maxlon": 129.0504935
+  },
+  "geometry": [
+    { "lat": 35.1975898, "lon": 129.0503436 },
+    { "lat": 35.1975978, "lon": 129.0504935 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 489848086,
+  "bounds": {
+    "minlat": 35.1975617,
+    "minlon": 129.0503472,
+    "maxlat": 35.1975716,
+    "maxlon": 129.0504966
+  },
+  "geometry": [
+    { "lat": 35.1975617, "lon": 129.0503472 },
+    { "lat": 35.1975716, "lon": 129.0504966 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 489848087,
+  "bounds": {
+    "minlat": 35.1974900,
+    "minlon": 129.0504966,
+    "maxlat": 35.1975716,
+    "maxlon": 129.0505065
+  },
+  "geometry": [
+    { "lat": 35.1975716, "lon": 129.0504966 },
+    { "lat": 35.1974900, "lon": 129.0505065 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 489848088,
+  "bounds": {
+    "minlat": 35.1975978,
+    "minlon": 129.0504838,
+    "maxlat": 35.1976760,
+    "maxlon": 129.0504935
+  },
+  "geometry": [
+    { "lat": 35.1975978, "lon": 129.0504935 },
+    { "lat": 35.1976760, "lon": 129.0504838 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 494105156,
+  "bounds": {
+    "minlat": 35.1278157,
+    "minlon": 129.0942275,
+    "maxlat": 35.1279358,
+    "maxlon": 129.0943720
+  },
+  "geometry": [
+    { "lat": 35.1279358, "lon": 129.0943720 },
+    { "lat": 35.1278157, "lon": 129.0942275 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "lit": "yes",
+    "width": "8"
+  }
+},
+{
+  "type": "way",
+  "id": 494105159,
+  "bounds": {
+    "minlat": 35.1277208,
+    "minlon": 129.0951126,
+    "maxlat": 35.1279276,
+    "maxlon": 129.0952492
+  },
+  "geometry": [
+    { "lat": 35.1279276, "lon": 129.0951126 },
+    { "lat": 35.1279019, "lon": 129.0951296 },
+    { "lat": 35.1277208, "lon": 129.0952492 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 498976918,
+  "bounds": {
+    "minlat": 35.1071371,
+    "minlon": 129.0304588,
+    "maxlat": 35.1078007,
+    "maxlon": 129.0308773
+  },
+  "geometry": [
+    { "lat": 35.1071371, "lon": 129.0308773 },
+    { "lat": 35.1075767, "lon": 129.0306000 },
+    { "lat": 35.1078007, "lon": 129.0304588 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "대청북길39번길",
+    "name:en": "Daecheongbuk-gil 39beon-gil",
+    "name:ko": "대청북길39번길",
+    "noname": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 502327105,
+  "bounds": {
+    "minlat": 35.1058482,
+    "minlon": 129.0349371,
+    "maxlat": 35.1059191,
+    "maxlon": 129.0352324
+  },
+  "geometry": [
+    { "lat": 35.1058482, "lon": 129.0352324 },
+    { "lat": 35.1059191, "lon": 129.0349371 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 502346252,
+  "bounds": {
+    "minlat": 35.1121208,
+    "minlon": 129.0323536,
+    "maxlat": 35.1121676,
+    "maxlon": 129.0326500
+  },
+  "geometry": [
+    { "lat": 35.1121208, "lon": 129.0323536 },
+    { "lat": 35.1121676, "lon": 129.0326500 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 502348665,
+  "bounds": {
+    "minlat": 35.1105673,
+    "minlon": 129.0333705,
+    "maxlat": 35.1109125,
+    "maxlon": 129.0344837
+  },
+  "geometry": [
+    { "lat": 35.1105673, "lon": 129.0333705 },
+    { "lat": 35.1106652, "lon": 129.0336610 },
+    { "lat": 35.1107626, "lon": 129.0339481 },
+    { "lat": 35.1108665, "lon": 129.0342244 },
+    { "lat": 35.1108939, "lon": 129.0342972 },
+    { "lat": 35.1109125, "lon": 129.0343346 },
+    { "lat": 35.1108990, "lon": 129.0344837 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "name": "중구로181번길"
+  }
+},
+{
+  "type": "way",
+  "id": 502348709,
+  "bounds": {
+    "minlat": 35.1098253,
+    "minlon": 129.0342427,
+    "maxlat": 35.1101181,
+    "maxlon": 129.0349112
+  },
+  "geometry": [
+    { "lat": 35.1098253, "lon": 129.0342427 },
+    { "lat": 35.1098961, "lon": 129.0344092 },
+    { "lat": 35.1099125, "lon": 129.0344653 },
+    { "lat": 35.1099465, "lon": 129.0345576 },
+    { "lat": 35.1099784, "lon": 129.0346287 },
+    { "lat": 35.1100227, "lon": 129.0347481 },
+    { "lat": 35.1101181, "lon": 129.0349112 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "중구로171번길",
+    "name:en": "Junggu-ro 171beon-gil",
+    "name:ko": "중구로171번길",
+    "step_count": "95"
+  }
+},
+{
+  "type": "way",
+  "id": 502350131,
+  "bounds": {
+    "minlat": 35.1084921,
+    "minlon": 129.0343400,
+    "maxlat": 35.1088400,
+    "maxlon": 129.0345973
+  },
+  "geometry": [
+    { "lat": 35.1088400, "lon": 129.0343400 },
+    { "lat": 35.1085983, "lon": 129.0345005 },
+    { "lat": 35.1084921, "lon": 129.0345973 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "name": "중구로143번길",
+    "name:en": "Junggu-ro 143beon-gil",
+    "name:ko": "중구로143번길"
+  }
+},
+{
+  "type": "way",
+  "id": 502508741,
+  "bounds": {
+    "minlat": 35.1093379,
+    "minlon": 129.0303294,
+    "maxlat": 35.1095500,
+    "maxlon": 129.0307273
+  },
+  "geometry": [
+    { "lat": 35.1095500, "lon": 129.0307273 },
+    { "lat": 35.1093379, "lon": 129.0303294 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로361번길",
+    "name:en": "Mangyang-ro 361beon-gil",
+    "name:ko": "망양로361번길"
+  }
+},
+{
+  "type": "way",
+  "id": 502508742,
+  "bounds": {
+    "minlat": 35.1089658,
+    "minlon": 129.0301810,
+    "maxlat": 35.1091258,
+    "maxlon": 129.0304907
+  },
+  "geometry": [
+    { "lat": 35.1089658, "lon": 129.0301810 },
+    { "lat": 35.1091258, "lon": 129.0304907 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로361번길",
+    "name:en": "Mangyang-ro 361beon-gil",
+    "name:ko": "망양로361번길"
+  }
+},
+{
+  "type": "way",
+  "id": 502508743,
+  "bounds": {
+    "minlat": 35.1087397,
+    "minlon": 129.0303192,
+    "maxlat": 35.1089136,
+    "maxlon": 129.0306521
+  },
+  "geometry": [
+    { "lat": 35.1087397, "lon": 129.0303192 },
+    { "lat": 35.1089136, "lon": 129.0306521 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로361번길",
+    "name:en": "Mangyang-ro 361beon-gil",
+    "name:ko": "망양로361번길"
+  }
+},
+{
+  "type": "way",
+  "id": 502508744,
+  "bounds": {
+    "minlat": 35.1086899,
+    "minlon": 129.0308222,
+    "maxlat": 35.1088922,
+    "maxlon": 129.0312031
+  },
+  "geometry": [
+    { "lat": 35.1086899, "lon": 129.0308222 },
+    { "lat": 35.1088922, "lon": 129.0312031 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "name": "망양로",
+    "name:en": "Mangyang-ro",
+    "name:ko": "망양로"
+  }
+},
+{
+  "type": "way",
+  "id": 502508746,
+  "bounds": {
+    "minlat": 35.1082618,
+    "minlon": 129.0308516,
+    "maxlat": 35.1084221,
+    "maxlon": 129.0313126
+  },
+  "geometry": [
+    { "lat": 35.1084221, "lon": 129.0308516 },
+    { "lat": 35.1082618, "lon": 129.0311359 },
+    { "lat": 35.1083025, "lon": 129.0312383 },
+    { "lat": 35.1083159, "lon": 129.0313126 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "name:en": "Mangyang-ro",
+    "name:ko": "망양로",
+    "ramp": "no",
+    "step_count": "50"
+  }
+},
+{
+  "type": "way",
+  "id": 502508750,
+  "bounds": {
+    "minlat": 35.1078007,
+    "minlon": 129.0299709,
+    "maxlat": 35.1083809,
+    "maxlon": 129.0304588
+  },
+  "geometry": [
+    { "lat": 35.1083809, "lon": 129.0299709 },
+    { "lat": 35.1080990, "lon": 129.0302088 },
+    { "lat": 35.1078007, "lon": 129.0304588 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "대청북길39번길",
+    "name:en": "Daecheongbuk-gil 39beon-gil",
+    "name:ko": "대청북길39번길",
+    "noname": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 502508762,
+  "bounds": {
+    "minlat": 35.1095903,
+    "minlon": 129.0335073,
+    "maxlat": 35.1097027,
+    "maxlon": 129.0339019
+  },
+  "geometry": [
+    { "lat": 35.1095903, "lon": 129.0335073 },
+    { "lat": 35.1096337, "lon": 129.0336932 },
+    { "lat": 35.1097027, "lon": 129.0339019 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "동영로31번길",
+    "name:en": "Dongyeong-ro 31beon-gil",
+    "name:ko": "동영로31번길"
+  }
+},
+{
+  "type": "way",
+  "id": 502510254,
+  "bounds": {
+    "minlat": 35.1040035,
+    "minlon": 129.0281231,
+    "maxlat": 35.1040226,
+    "maxlon": 129.0281823
+  },
+  "geometry": [
+    { "lat": 35.1040226, "lon": 129.0281231 },
+    { "lat": 35.1040035, "lon": 129.0281823 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "중구로65번길",
+    "name:en": "Junggu-ro 65beon-gil",
+    "name:ko": "중구로65번길"
+  }
+},
+{
+  "type": "way",
+  "id": 502513967,
+  "bounds": {
+    "minlat": 35.1106942,
+    "minlon": 129.0301000,
+    "maxlat": 35.1108185,
+    "maxlon": 129.0307475
+  },
+  "geometry": [
+    { "lat": 35.1106942, "lon": 129.0301000 },
+    { "lat": 35.1107476, "lon": 129.0304058 },
+    { "lat": 35.1108185, "lon": 129.0307475 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "ramp": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 502513970,
+  "bounds": {
+    "minlat": 35.1149294,
+    "minlon": 129.0332281,
+    "maxlat": 35.1155508,
+    "maxlon": 129.0344172
+  },
+  "geometry": [
+    { "lat": 35.1149294, "lon": 129.0344172 },
+    { "lat": 35.1151090, "lon": 129.0342651 },
+    { "lat": 35.1155508, "lon": 129.0335129 },
+    { "lat": 35.1154032, "lon": 129.0332281 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "영초길",
+    "name:en": "Yeongcho-gil",
+    "name:ko": "영초길",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 505862571,
+  "bounds": {
+    "minlat": 35.1923591,
+    "minlon": 129.0621366,
+    "maxlat": 35.1924232,
+    "maxlon": 129.0621563
+  },
+  "geometry": [
+    { "lat": 35.1923591, "lon": 129.0621563 },
+    { "lat": 35.1924232, "lon": 129.0621366 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 505862572,
+  "bounds": {
+    "minlat": 35.1925506,
+    "minlon": 129.0620806,
+    "maxlat": 35.1926147,
+    "maxlon": 129.0620982
+  },
+  "geometry": [
+    { "lat": 35.1925506, "lon": 129.0620982 },
+    { "lat": 35.1926147, "lon": 129.0620806 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 505862578,
+  "bounds": {
+    "minlat": 35.1927045,
+    "minlon": 129.0619459,
+    "maxlat": 35.1927247,
+    "maxlon": 129.0620482
+  },
+  "geometry": [
+    { "lat": 35.1927247, "lon": 129.0620482 },
+    { "lat": 35.1927045, "lon": 129.0619459 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 506015148,
+  "bounds": {
+    "minlat": 35.1944293,
+    "minlon": 129.0603621,
+    "maxlat": 35.1944669,
+    "maxlon": 129.0604586
+  },
+  "geometry": [
+    { "lat": 35.1944293, "lon": 129.0603621 },
+    { "lat": 35.1944669, "lon": 129.0604586 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 506039817,
+  "bounds": {
+    "minlat": 35.1982701,
+    "minlon": 129.0507456,
+    "maxlat": 35.1983353,
+    "maxlon": 129.0507549
+  },
+  "geometry": [
+    { "lat": 35.1982701, "lon": 129.0507549 },
+    { "lat": 35.1983353, "lon": 129.0507456 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 506039819,
+  "bounds": {
+    "minlat": 35.1980264,
+    "minlon": 129.0502880,
+    "maxlat": 35.1980360,
+    "maxlon": 129.0503992
+  },
+  "geometry": [
+    { "lat": 35.1980264, "lon": 129.0502880 },
+    { "lat": 35.1980360, "lon": 129.0503992 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 506039820,
+  "bounds": {
+    "minlat": 35.1974385,
+    "minlon": 129.0503628,
+    "maxlat": 35.1974472,
+    "maxlon": 129.0504644
+  },
+  "geometry": [
+    { "lat": 35.1974385, "lon": 129.0503628 },
+    { "lat": 35.1974472, "lon": 129.0504644 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 506039821,
+  "bounds": {
+    "minlat": 35.1969906,
+    "minlon": 129.0504198,
+    "maxlat": 35.1969995,
+    "maxlon": 129.0505334
+  },
+  "geometry": [
+    { "lat": 35.1969906, "lon": 129.0504198 },
+    { "lat": 35.1969995, "lon": 129.0505334 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 521773688,
+  "bounds": {
+    "minlat": 35.1467591,
+    "minlon": 129.0354999,
+    "maxlat": 35.1472580,
+    "maxlon": 129.0356635
+  },
+  "geometry": [
+    { "lat": 35.1472580, "lon": 129.0355476 },
+    { "lat": 35.1470793, "lon": 129.0356635 },
+    { "lat": 35.1468931, "lon": 129.0356060 },
+    { "lat": 35.1467591, "lon": 129.0354999 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 546727581,
+  "bounds": {
+    "minlat": 35.1570685,
+    "minlon": 129.0471876,
+    "maxlat": 35.1570954,
+    "maxlon": 129.0472507
+  },
+  "geometry": [
+    { "lat": 35.1570954, "lon": 129.0472507 },
+    { "lat": 35.1570685, "lon": 129.0471876 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 549452966,
+  "bounds": {
+    "minlat": 35.1635410,
+    "minlon": 129.0499650,
+    "maxlat": 35.1638644,
+    "maxlon": 129.0500120
+  },
+  "geometry": [
+    { "lat": 35.1638644, "lon": 129.0500120 },
+    { "lat": 35.1637119, "lon": 129.0499944 },
+    { "lat": 35.1635410, "lon": 129.0499650 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 549452967,
+  "bounds": {
+    "minlat": 35.1636752,
+    "minlon": 129.0504069,
+    "maxlat": 35.1638008,
+    "maxlon": 129.0504177
+  },
+  "geometry": [
+    { "lat": 35.1636752, "lon": 129.0504069 },
+    { "lat": 35.1638008, "lon": 129.0504177 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 555025001,
+  "bounds": {
+    "minlat": 35.1039284,
+    "minlon": 129.0289467,
+    "maxlat": 35.1040359,
+    "maxlon": 129.0290631
+  },
+  "geometry": [
+    { "lat": 35.1039284, "lon": 129.0290631 },
+    { "lat": 35.1040359, "lon": 129.0289467 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 568956503,
+  "bounds": {
+    "minlat": 35.1264502,
+    "minlon": 129.1009483,
+    "maxlat": 35.1265371,
+    "maxlon": 129.1010195
+  },
+  "geometry": [
+    { "lat": 35.1264502, "lon": 129.1009483 },
+    { "lat": 35.1265371, "lon": 129.1010195 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 568956504,
+  "bounds": {
+    "minlat": 35.1263091,
+    "minlon": 129.1013508,
+    "maxlat": 35.1263897,
+    "maxlon": 129.1014018
+  },
+  "geometry": [
+    { "lat": 35.1263091, "lon": 129.1013508 },
+    { "lat": 35.1263897, "lon": 129.1014018 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 569545437,
+  "bounds": {
+    "minlat": 35.1977250,
+    "minlon": 129.0991781,
+    "maxlat": 35.1977488,
+    "maxlon": 129.0992822
+  },
+  "geometry": [
+    { "lat": 35.1977488, "lon": 129.0991781 },
+    { "lat": 35.1977250, "lon": 129.0992822 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 569545438,
+  "bounds": {
+    "minlat": 35.1976716,
+    "minlon": 129.0993318,
+    "maxlat": 35.1977112,
+    "maxlon": 129.0994565
+  },
+  "geometry": [
+    { "lat": 35.1977112, "lon": 129.0993318 },
+    { "lat": 35.1976716, "lon": 129.0994565 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 569545441,
+  "bounds": {
+    "minlat": 35.1974046,
+    "minlon": 129.0992229,
+    "maxlat": 35.1974442,
+    "maxlon": 129.0993475
+  },
+  "geometry": [
+    { "lat": 35.1974442, "lon": 129.0992229 },
+    { "lat": 35.1974046, "lon": 129.0993475 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 569545442,
+  "bounds": {
+    "minlat": 35.1974580,
+    "minlon": 129.0990691,
+    "maxlat": 35.1974817,
+    "maxlon": 129.0991732
+  },
+  "geometry": [
+    { "lat": 35.1974817, "lon": 129.0990691 },
+    { "lat": 35.1974580, "lon": 129.0991732 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 610811137,
+  "bounds": {
+    "minlat": 35.1230252,
+    "minlon": 129.1013424,
+    "maxlat": 35.1232634,
+    "maxlon": 129.1019325
+  },
+  "geometry": [
+    { "lat": 35.1230252, "lon": 129.1013424 },
+    { "lat": 35.1232634, "lon": 129.1019325 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 610811138,
+  "bounds": {
+    "minlat": 35.1229401,
+    "minlon": 129.1013921,
+    "maxlat": 35.1231708,
+    "maxlon": 129.1019731
+  },
+  "geometry": [
+    { "lat": 35.1229401, "lon": 129.1013921 },
+    { "lat": 35.1231708, "lon": 129.1019731 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 624370415,
+  "bounds": {
+    "minlat": 35.0810462,
+    "minlon": 129.0414257,
+    "maxlat": 35.0811472,
+    "maxlon": 129.0416282
+  },
+  "geometry": [
+    { "lat": 35.0811186, "lon": 129.0416282 },
+    { "lat": 35.0811011, "lon": 129.0415961 },
+    { "lat": 35.0811472, "lon": 129.0415478 },
+    { "lat": 35.0811154, "lon": 129.0414847 },
+    { "lat": 35.0810901, "lon": 129.0415075 },
+    { "lat": 35.0810462, "lon": 129.0414257 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 626523484,
+  "bounds": {
+    "minlat": 35.1951708,
+    "minlon": 129.0853684,
+    "maxlat": 35.1953069,
+    "maxlon": 129.0854764
+  },
+  "geometry": [
+    { "lat": 35.1951708, "lon": 129.0853684 },
+    { "lat": 35.1953069, "lon": 129.0854764 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 626523518,
+  "bounds": {
+    "minlat": 35.1926722,
+    "minlon": 129.0967518,
+    "maxlat": 35.1928492,
+    "maxlon": 129.0968280
+  },
+  "geometry": [
+    { "lat": 35.1926722, "lon": 129.0967518 },
+    { "lat": 35.1927094, "lon": 129.0967698 },
+    { "lat": 35.1928492, "lon": 129.0968280 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 626525964,
+  "bounds": {
+    "minlat": 35.1921167,
+    "minlon": 129.0989590,
+    "maxlat": 35.1922700,
+    "maxlon": 129.0990035
+  },
+  "geometry": [
+    { "lat": 35.1922700, "lon": 129.0990035 },
+    { "lat": 35.1921167, "lon": 129.0989590 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 626525974,
+  "bounds": {
+    "minlat": 35.1899734,
+    "minlon": 129.1086216,
+    "maxlat": 35.1900748,
+    "maxlon": 129.1086272
+  },
+  "geometry": [
+    { "lat": 35.1900748, "lon": 129.1086272 },
+    { "lat": 35.1899734, "lon": 129.1086216 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 666705655,
+  "bounds": {
+    "minlat": 35.0981710,
+    "minlon": 129.0379654,
+    "maxlat": 35.0981868,
+    "maxlon": 129.0381015
+  },
+  "geometry": [
+    { "lat": 35.0981710, "lon": 129.0381015 },
+    { "lat": 35.0981868, "lon": 129.0379654 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "lit": "yes",
+    "name": "부산대교 출입로",
+    "surface": "concrete",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 666705660,
+  "bounds": {
+    "minlat": 35.0945270,
+    "minlon": 129.0399130,
+    "maxlat": 35.0945612,
+    "maxlon": 129.0399167
+  },
+  "geometry": [
+    { "lat": 35.0945612, "lon": 129.0399167 },
+    { "lat": 35.0945270, "lon": 129.0399130 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "lit": "yes",
+    "name": "부산대교 출입로",
+    "surface": "concrete",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 666705664,
+  "bounds": {
+    "minlat": 35.0947048,
+    "minlon": 129.0399887,
+    "maxlat": 35.0947284,
+    "maxlon": 129.0400145
+  },
+  "geometry": [
+    { "lat": 35.0947284, "lon": 129.0400145 },
+    { "lat": 35.0947048, "lon": 129.0399887 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "lit": "yes",
+    "name": "부산대교 출입로",
+    "surface": "concrete",
+    "width": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 684497547,
+  "bounds": {
+    "minlat": 35.1145991,
+    "minlon": 129.0324555,
+    "maxlat": 35.1149523,
+    "maxlon": 129.0325399
+  },
+  "geometry": [
+    { "lat": 35.1145991, "lon": 129.0324555 },
+    { "lat": 35.1149523, "lon": 129.0325399 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 744531510,
+  "bounds": {
+    "minlat": 35.1458778,
+    "minlon": 129.0101173,
+    "maxlat": 35.1460280,
+    "maxlon": 129.0101616
+  },
+  "geometry": [
+    { "lat": 35.1458778, "lon": 129.0101616 },
+    { "lat": 35.1460280, "lon": 129.0101173 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 744531511,
+  "bounds": {
+    "minlat": 35.1456760,
+    "minlon": 129.0101884,
+    "maxlat": 35.1457900,
+    "maxlon": 129.0102273
+  },
+  "geometry": [
+    { "lat": 35.1457900, "lon": 129.0101884 },
+    { "lat": 35.1456760, "lon": 129.0102273 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 744531516,
+  "bounds": {
+    "minlat": 35.1450257,
+    "minlon": 129.0083238,
+    "maxlat": 35.1451264,
+    "maxlon": 129.0083431
+  },
+  "geometry": [
+    { "lat": 35.1450257, "lon": 129.0083431 },
+    { "lat": 35.1451264, "lon": 129.0083238 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 744531517,
+  "bounds": {
+    "minlat": 35.1451926,
+    "minlon": 129.0082899,
+    "maxlat": 35.1452871,
+    "maxlon": 129.0083092
+  },
+  "geometry": [
+    { "lat": 35.1451926, "lon": 129.0083092 },
+    { "lat": 35.1452871, "lon": 129.0082899 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 759423419,
+  "bounds": {
+    "minlat": 35.1030313,
+    "minlon": 129.0275176,
+    "maxlat": 35.1038741,
+    "maxlon": 129.0275850
+  },
+  "geometry": [
+    { "lat": 35.1038741, "lon": 129.0275850 },
+    { "lat": 35.1037823, "lon": 129.0275783 },
+    { "lat": 35.1035461, "lon": 129.0275611 },
+    { "lat": 35.1034046, "lon": 129.0275492 },
+    { "lat": 35.1030313, "lon": 129.0275176 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "대청로",
+    "name:en": "Daecheong-ro",
+    "name:ko": "대청로"
+  }
+},
+{
+  "type": "way",
+  "id": 759423427,
+  "bounds": {
+    "minlat": 35.1049571,
+    "minlon": 129.0311764,
+    "maxlat": 35.1052026,
+    "maxlon": 129.0311899
+  },
+  "geometry": [
+    { "lat": 35.1049571, "lon": 129.0311899 },
+    { "lat": 35.1052026, "lon": 129.0311764 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "name": "대청로99번길",
+    "name:en": "Daecheong-ro 99beon-gil",
+    "name:ko": "대청로99번길",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 761369684,
+  "bounds": {
+    "minlat": 35.1488559,
+    "minlon": 129.1057414,
+    "maxlat": 35.1489080,
+    "maxlon": 129.1059861
+  },
+  "geometry": [
+    { "lat": 35.1489080, "lon": 129.1059861 },
+    { "lat": 35.1488559, "lon": 129.1057414 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "ramp": "no",
+    "stroller": "no",
+    "surface": "wood",
+    "width": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 766844387,
+  "bounds": {
+    "minlat": 35.1035333,
+    "minlon": 129.0007433,
+    "maxlat": 35.1035797,
+    "maxlon": 129.0009125
+  },
+  "geometry": [
+    { "lat": 35.1035333, "lon": 129.0009125 },
+    { "lat": 35.1035797, "lon": 129.0007433 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 776929712,
+  "bounds": {
+    "minlat": 35.1084221,
+    "minlon": 129.0301931,
+    "maxlat": 35.1086887,
+    "maxlon": 129.0308516
+  },
+  "geometry": [
+    { "lat": 35.1084221, "lon": 129.0308516 },
+    { "lat": 35.1086450, "lon": 129.0303501 },
+    { "lat": 35.1086887, "lon": 129.0301931 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 776929713,
+  "bounds": {
+    "minlat": 35.1094068,
+    "minlon": 129.0298776,
+    "maxlat": 35.1095503,
+    "maxlon": 129.0301679
+  },
+  "geometry": [
+    { "lat": 35.1095503, "lon": 129.0301679 },
+    { "lat": 35.1094068, "lon": 129.0298776 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로369번길",
+    "name:en": "Mangyang-ro 369beon-gil",
+    "name:ko": "망양로369번길"
+  }
+},
+{
+  "type": "way",
+  "id": 776929714,
+  "bounds": {
+    "minlat": 35.1096404,
+    "minlon": 129.0297143,
+    "maxlat": 35.1097855,
+    "maxlon": 129.0299891
+  },
+  "geometry": [
+    { "lat": 35.1097855, "lon": 129.0299891 },
+    { "lat": 35.1096404, "lon": 129.0297143 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로383번안길",
+    "name:en": "Mangyang-ro 383beonan-gil",
+    "name:ko": "망양로383번안길"
+  }
+},
+{
+  "type": "way",
+  "id": 777172657,
+  "bounds": {
+    "minlat": 35.1068011,
+    "minlon": 129.0308773,
+    "maxlat": 35.1071371,
+    "maxlon": 129.0310878
+  },
+  "geometry": [
+    { "lat": 35.1068011, "lon": 129.0310878 },
+    { "lat": 35.1069669, "lon": 129.0309862 },
+    { "lat": 35.1071371, "lon": 129.0308773 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "대청북길39번길",
+    "name:en": "Daecheongbuk-gil 39beon-gil",
+    "name:ko": "대청북길39번길",
+    "noname": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 777172658,
+  "bounds": {
+    "minlat": 35.1065538,
+    "minlon": 129.0310878,
+    "maxlat": 35.1068011,
+    "maxlon": 129.0312562
+  },
+  "geometry": [
+    { "lat": 35.1065538, "lon": 129.0312562 },
+    { "lat": 35.1068011, "lon": 129.0310878 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "noname": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 848906485,
+  "bounds": {
+    "minlat": 35.1649705,
+    "minlon": 129.1045120,
+    "maxlat": 35.1653011,
+    "maxlon": 129.1047818
+  },
+  "geometry": [
+    { "lat": 35.1649705, "lon": 129.1047818 },
+    { "lat": 35.1650862, "lon": 129.1047353 },
+    { "lat": 35.1651531, "lon": 129.1045889 },
+    { "lat": 35.1653011, "lon": 129.1045120 }
+  ],
+  "tags": {
+    "access": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 848906486,
+  "bounds": {
+    "minlat": 35.1648101,
+    "minlon": 129.1042972,
+    "maxlat": 35.1649554,
+    "maxlon": 129.1046604
+  },
+  "geometry": [
+    { "lat": 35.1649526, "lon": 129.1046604 },
+    { "lat": 35.1649554, "lon": 129.1044765 },
+    { "lat": 35.1648101, "lon": 129.1042972 }
+  ],
+  "tags": {
+    "access": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "surface": "asphalt",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 895269261,
+  "bounds": {
+    "minlat": 35.1171661,
+    "minlon": 129.0348848,
+    "maxlat": 35.1171686,
+    "maxlon": 129.0354510
+  },
+  "geometry": [
+    { "lat": 35.1171661, "lon": 129.0354510 },
+    { "lat": 35.1171686, "lon": 129.0348848 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "name": "168계단",
+    "name:en": "168 Steps",
+    "name:ja": "168階段",
+    "name:ko": "168계단",
+    "step_count": "168",
+    "surface": "concrete",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 895269267,
+  "bounds": {
+    "minlat": 35.1119480,
+    "minlon": 129.0323547,
+    "maxlat": 35.1119498,
+    "maxlon": 129.0326428
+  },
+  "geometry": [
+    { "lat": 35.1119480, "lon": 129.0323547 },
+    { "lat": 35.1119498, "lon": 129.0326428 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 973467041,
+  "bounds": {
+    "minlat": 35.0976442,
+    "minlon": 129.0073952,
+    "maxlat": 35.0979681,
+    "maxlon": 129.0074891
+  },
+  "geometry": [
+    { "lat": 35.0979681, "lon": 129.0074263 },
+    { "lat": 35.0979389, "lon": 129.0074443 },
+    { "lat": 35.0978924, "lon": 129.0073952 },
+    { "lat": 35.0978603, "lon": 129.0074274 },
+    { "lat": 35.0978113, "lon": 129.0074321 },
+    { "lat": 35.0977594, "lon": 129.0074434 },
+    { "lat": 35.0977160, "lon": 129.0074668 },
+    { "lat": 35.0976799, "lon": 129.0074594 },
+    { "lat": 35.0976442, "lon": 129.0074891 }
+  ],
+  "tags": {
+    "fixme": "approximativz",
+    "highway": "steps",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 998667404,
+  "bounds": {
+    "minlat": 35.1396558,
+    "minlon": 129.0331517,
+    "maxlat": 35.1398893,
+    "maxlon": 129.0331701
+  },
+  "geometry": [
+    { "lat": 35.1398893, "lon": 129.0331701 },
+    { "lat": 35.1396558, "lon": 129.0331517 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 998667406,
+  "bounds": {
+    "minlat": 35.1396722,
+    "minlon": 129.0334960,
+    "maxlat": 35.1398213,
+    "maxlon": 129.0335102
+  },
+  "geometry": [
+    { "lat": 35.1396722, "lon": 129.0334960 },
+    { "lat": 35.1398213, "lon": 129.0335102 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 998667421,
+  "bounds": {
+    "minlat": 35.1396269,
+    "minlon": 129.0339920,
+    "maxlat": 35.1397703,
+    "maxlon": 129.0340069
+  },
+  "geometry": [
+    { "lat": 35.1397703, "lon": 129.0340069 },
+    { "lat": 35.1396269, "lon": 129.0339920 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 998667424,
+  "bounds": {
+    "minlat": 35.1397250,
+    "minlon": 129.0328638,
+    "maxlat": 35.1399295,
+    "maxlon": 129.0328925
+  },
+  "geometry": [
+    { "lat": 35.1399295, "lon": 129.0328925 },
+    { "lat": 35.1397250, "lon": 129.0328638 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 998671857,
+  "bounds": {
+    "minlat": 35.1424458,
+    "minlon": 129.0347348,
+    "maxlat": 35.1424615,
+    "maxlon": 129.0348175
+  },
+  "geometry": [
+    { "lat": 35.1424615, "lon": 129.0347348 },
+    { "lat": 35.1424458, "lon": 129.0348175 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1047785902,
+  "bounds": {
+    "minlat": 35.1449895,
+    "minlon": 129.0373768,
+    "maxlat": 35.1451914,
+    "maxlon": 129.0380908
+  },
+  "geometry": [
+    { "lat": 35.1451508, "lon": 129.0373768 },
+    { "lat": 35.1451914, "lon": 129.0375552 },
+    { "lat": 35.1451352, "lon": 129.0377072 },
+    { "lat": 35.1450302, "lon": 129.0377754 },
+    { "lat": 35.1449895, "lon": 129.0379588 },
+    { "lat": 35.1449904, "lon": 129.0380908 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1047796184,
+  "bounds": {
+    "minlat": 35.1450996,
+    "minlon": 129.0396012,
+    "maxlat": 35.1451623,
+    "maxlon": 129.0398498
+  },
+  "geometry": [
+    { "lat": 35.1450996, "lon": 129.0398498 },
+    { "lat": 35.1451570, "lon": 129.0397654 },
+    { "lat": 35.1451623, "lon": 129.0396766 },
+    { "lat": 35.1451467, "lon": 129.0396012 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1047796187,
+  "bounds": {
+    "minlat": 35.1433520,
+    "minlon": 129.0384597,
+    "maxlat": 35.1433850,
+    "maxlon": 129.0386789
+  },
+  "geometry": [
+    { "lat": 35.1433520, "lon": 129.0384597 },
+    { "lat": 35.1433850, "lon": 129.0386789 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "안창로72번길",
+    "name:en": "Anchang-ro 72beon-gil",
+    "name:ko": "안창로72번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1047798540,
+  "bounds": {
+    "minlat": 35.1432439,
+    "minlon": 129.0355360,
+    "maxlat": 35.1435974,
+    "maxlon": 129.0359952
+  },
+  "geometry": [
+    { "lat": 35.1432439, "lon": 129.0355360 },
+    { "lat": 35.1432759, "lon": 129.0355455 },
+    { "lat": 35.1432959, "lon": 129.0355660 },
+    { "lat": 35.1434716, "lon": 129.0358968 },
+    { "lat": 35.1434931, "lon": 129.0359369 },
+    { "lat": 35.1435206, "lon": 129.0359720 },
+    { "lat": 35.1435974, "lon": 129.0359952 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1050939182,
+  "bounds": {
+    "minlat": 35.0982428,
+    "minlon": 129.0146892,
+    "maxlat": 35.0989387,
+    "maxlon": 129.0154311
+  },
+  "geometry": [
+    { "lat": 35.0989387, "lon": 129.0154311 },
+    { "lat": 35.0988410, "lon": 129.0154284 },
+    { "lat": 35.0988256, "lon": 129.0154150 },
+    { "lat": 35.0988037, "lon": 129.0153332 },
+    { "lat": 35.0987927, "lon": 129.0153117 },
+    { "lat": 35.0987488, "lon": 129.0152621 },
+    { "lat": 35.0987126, "lon": 129.0152219 },
+    { "lat": 35.0986720, "lon": 129.0151884 },
+    { "lat": 35.0986325, "lon": 129.0151790 },
+    { "lat": 35.0986007, "lon": 129.0151414 },
+    { "lat": 35.0986189, "lon": 129.0151082 },
+    { "lat": 35.0985974, "lon": 129.0150717 },
+    { "lat": 35.0985727, "lon": 129.0150267 },
+    { "lat": 35.0985584, "lon": 129.0150490 },
+    { "lat": 35.0985118, "lon": 129.0150301 },
+    { "lat": 35.0984438, "lon": 129.0149027 },
+    { "lat": 35.0984127, "lon": 129.0148317 },
+    { "lat": 35.0983615, "lon": 129.0147994 },
+    { "lat": 35.0983264, "lon": 129.0147800 },
+    { "lat": 35.0982902, "lon": 129.0147820 },
+    { "lat": 35.0982428, "lon": 129.0146892 }
+  ],
+  "tags": {
+    "alt_name": "비석문화마을 가는길",
+    "highway": "steps",
+    "name": "아미로128번길",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1050941190,
+  "bounds": {
+    "minlat": 35.0981833,
+    "minlon": 129.0147415,
+    "maxlat": 35.0982818,
+    "maxlon": 129.0149057
+  },
+  "geometry": [
+    { "lat": 35.0982818, "lon": 129.0148343 },
+    { "lat": 35.0982802, "lon": 129.0148768 },
+    { "lat": 35.0982554, "lon": 129.0149009 },
+    { "lat": 35.0982178, "lon": 129.0149057 },
+    { "lat": 35.0981833, "lon": 129.0148797 },
+    { "lat": 35.0981871, "lon": 129.0148263 },
+    { "lat": 35.0981999, "lon": 129.0147415 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1050944488,
+  "bounds": {
+    "minlat": 35.0989512,
+    "minlon": 129.0127497,
+    "maxlat": 35.0992131,
+    "maxlon": 129.0131764
+  },
+  "geometry": [
+    { "lat": 35.0992131, "lon": 129.0131764 },
+    { "lat": 35.0991932, "lon": 129.0131512 },
+    { "lat": 35.0991500, "lon": 129.0131180 },
+    { "lat": 35.0991159, "lon": 129.0130931 },
+    { "lat": 35.0991183, "lon": 129.0130609 },
+    { "lat": 35.0991180, "lon": 129.0130506 },
+    { "lat": 35.0991038, "lon": 129.0129983 },
+    { "lat": 35.0990709, "lon": 129.0129561 },
+    { "lat": 35.0990593, "lon": 129.0129333 },
+    { "lat": 35.0990376, "lon": 129.0129265 },
+    { "lat": 35.0990182, "lon": 129.0128709 },
+    { "lat": 35.0989738, "lon": 129.0127911 },
+    { "lat": 35.0989512, "lon": 129.0127497 }
+  ],
+  "tags": {
+    "alt_name": "비석문화마을 가는길",
+    "highway": "steps",
+    "name": "아미로70번길",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1050968745,
+  "bounds": {
+    "minlat": 35.0981749,
+    "minlon": 129.0119949,
+    "maxlat": 35.0983957,
+    "maxlon": 129.0125129
+  },
+  "geometry": [
+    { "lat": 35.0983957, "lon": 129.0119949 },
+    { "lat": 35.0983681, "lon": 129.0120462 },
+    { "lat": 35.0983311, "lon": 129.0120914 },
+    { "lat": 35.0982962, "lon": 129.0121340 },
+    { "lat": 35.0982847, "lon": 129.0121481 },
+    { "lat": 35.0982474, "lon": 129.0122196 },
+    { "lat": 35.0982386, "lon": 129.0122366 },
+    { "lat": 35.0982218, "lon": 129.0123156 },
+    { "lat": 35.0982122, "lon": 129.0123559 },
+    { "lat": 35.0981874, "lon": 129.0124605 },
+    { "lat": 35.0981784, "lon": 129.0124982 },
+    { "lat": 35.0981749, "lon": 129.0125129 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "아미로12번길",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1058724004,
+  "bounds": {
+    "minlat": 35.1213697,
+    "minlon": 129.0160070,
+    "maxlat": 35.1216639,
+    "maxlon": 129.0160450
+  },
+  "geometry": [
+    { "lat": 35.1213697, "lon": 129.0160450 },
+    { "lat": 35.1216639, "lon": 129.0160070 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1071397898,
+  "bounds": {
+    "minlat": 35.1314753,
+    "minlon": 129.0404299,
+    "maxlat": 35.1316174,
+    "maxlon": 129.0407210
+  },
+  "geometry": [
+    { "lat": 35.1314753, "lon": 129.0407210 },
+    { "lat": 35.1316174, "lon": 129.0404299 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1108305249,
+  "bounds": {
+    "minlat": 35.0889814,
+    "minlon": 129.0042829,
+    "maxlat": 35.0890033,
+    "maxlon": 129.0043786
+  },
+  "geometry": [
+    { "lat": 35.0890033, "lon": 129.0042829 },
+    { "lat": 35.0889814, "lon": 129.0043786 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1116157838,
+  "bounds": {
+    "minlat": 35.1355961,
+    "minlon": 129.1039247,
+    "maxlat": 35.1356623,
+    "maxlon": 129.1039381
+  },
+  "geometry": [
+    { "lat": 35.1356623, "lon": 129.1039247 },
+    { "lat": 35.1355961, "lon": 129.1039381 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1116731051,
+  "bounds": {
+    "minlat": 35.1435340,
+    "minlon": 129.0337517,
+    "maxlat": 35.1435616,
+    "maxlon": 129.0338873
+  },
+  "geometry": [
+    { "lat": 35.1435616, "lon": 129.0337517 },
+    { "lat": 35.1435340, "lon": 129.0338873 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1125147288,
+  "bounds": {
+    "minlat": 35.1856859,
+    "minlon": 128.9925388,
+    "maxlat": 35.1859008,
+    "maxlon": 128.9928417
+  },
+  "geometry": [
+    { "lat": 35.1856859, "lon": 128.9925542 },
+    { "lat": 35.1857142, "lon": 128.9925388 },
+    { "lat": 35.1858102, "lon": 128.9925937 },
+    { "lat": 35.1859008, "lon": 128.9927324 },
+    { "lat": 35.1859008, "lon": 128.9928417 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "name": "모라성당 계단",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1143185847,
+  "bounds": {
+    "minlat": 35.0768098,
+    "minlon": 129.0462041,
+    "maxlat": 35.0769363,
+    "maxlon": 129.0463936
+  },
+  "geometry": [
+    { "lat": 35.0768274, "lon": 129.0462041 },
+    { "lat": 35.0768098, "lon": 129.0462658 },
+    { "lat": 35.0768932, "lon": 129.0462557 },
+    { "lat": 35.0768998, "lon": 129.0462658 },
+    { "lat": 35.0768856, "lon": 129.0462926 },
+    { "lat": 35.0769363, "lon": 129.0463936 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143185848,
+  "bounds": {
+    "minlat": 35.0768029,
+    "minlon": 129.0461451,
+    "maxlat": 35.0770074,
+    "maxlon": 129.0464844
+  },
+  "geometry": [
+    { "lat": 35.0768029, "lon": 129.0461625 },
+    { "lat": 35.0768274, "lon": 129.0462041 },
+    { "lat": 35.0768493, "lon": 129.0461840 },
+    { "lat": 35.0769953, "lon": 129.0461451 },
+    { "lat": 35.0770074, "lon": 129.0461652 },
+    { "lat": 35.0769514, "lon": 129.0463798 },
+    { "lat": 35.0769363, "lon": 129.0463936 },
+    { "lat": 35.0768911, "lon": 129.0464348 },
+    { "lat": 35.0769053, "lon": 129.0464549 },
+    { "lat": 35.0769832, "lon": 129.0464589 },
+    { "lat": 35.0770049, "lon": 129.0464844 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143185849,
+  "bounds": {
+    "minlat": 35.0776775,
+    "minlon": 129.0453595,
+    "maxlat": 35.0779422,
+    "maxlon": 129.0458356
+  },
+  "geometry": [
+    { "lat": 35.0776775, "lon": 129.0453595 },
+    { "lat": 35.0776892, "lon": 129.0453713 },
+    { "lat": 35.0776785, "lon": 129.0453900 },
+    { "lat": 35.0777434, "lon": 129.0454433 },
+    { "lat": 35.0777740, "lon": 129.0454685 },
+    { "lat": 35.0777863, "lon": 129.0454829 },
+    { "lat": 35.0778015, "lon": 129.0455007 },
+    { "lat": 35.0778075, "lon": 129.0455262 },
+    { "lat": 35.0777960, "lon": 129.0456536 },
+    { "lat": 35.0777949, "lon": 129.0457314 },
+    { "lat": 35.0778097, "lon": 129.0457877 },
+    { "lat": 35.0778393, "lon": 129.0457971 },
+    { "lat": 35.0778986, "lon": 129.0458031 },
+    { "lat": 35.0779422, "lon": 129.0458356 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143185850,
+  "bounds": {
+    "minlat": 35.0775890,
+    "minlon": 129.0454725,
+    "maxlat": 35.0777863,
+    "maxlon": 129.0455074
+  },
+  "geometry": [
+    { "lat": 35.0775890, "lon": 129.0454845 },
+    { "lat": 35.0776110, "lon": 129.0455074 },
+    { "lat": 35.0776379, "lon": 129.0454725 },
+    { "lat": 35.0776467, "lon": 129.0454806 },
+    { "lat": 35.0777076, "lon": 129.0454929 },
+    { "lat": 35.0777696, "lon": 129.0455054 },
+    { "lat": 35.0777863, "lon": 129.0454829 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143185851,
+  "bounds": {
+    "minlat": 35.0756086,
+    "minlon": 129.0481272,
+    "maxlat": 35.0756717,
+    "maxlon": 129.0485269
+  },
+  "geometry": [
+    { "lat": 35.0756450, "lon": 129.0481272 },
+    { "lat": 35.0756086, "lon": 129.0481782 },
+    { "lat": 35.0756102, "lon": 129.0482184 },
+    { "lat": 35.0756289, "lon": 129.0483378 },
+    { "lat": 35.0756453, "lon": 129.0483432 },
+    { "lat": 35.0756717, "lon": 129.0483941 },
+    { "lat": 35.0756470, "lon": 129.0485248 },
+    { "lat": 35.0756563, "lon": 129.0485269 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143185856,
+  "bounds": {
+    "minlat": 35.0794954,
+    "minlon": 129.0432804,
+    "maxlat": 35.0798453,
+    "maxlon": 129.0434347
+  },
+  "geometry": [
+    { "lat": 35.0794954, "lon": 129.0432804 },
+    { "lat": 35.0796996, "lon": 129.0434347 },
+    { "lat": 35.0798453, "lon": 129.0434044 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143793065,
+  "bounds": {
+    "minlat": 35.0811768,
+    "minlon": 129.0412918,
+    "maxlat": 35.0812234,
+    "maxlon": 129.0412963
+  },
+  "geometry": [
+    { "lat": 35.0811768, "lon": 129.0412918 },
+    { "lat": 35.0811917, "lon": 129.0412960 },
+    { "lat": 35.0812064, "lon": 129.0412963 },
+    { "lat": 35.0812234, "lon": 129.0412928 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143793069,
+  "bounds": {
+    "minlat": 35.0809945,
+    "minlon": 129.0414353,
+    "maxlat": 35.0810466,
+    "maxlon": 129.0414770
+  },
+  "geometry": [
+    { "lat": 35.0809945, "lon": 129.0414770 },
+    { "lat": 35.0810466, "lon": 129.0414353 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143805697,
+  "bounds": {
+    "minlat": 35.0777471,
+    "minlon": 129.0452615,
+    "maxlat": 35.0778020,
+    "maxlon": 129.0454829
+  },
+  "geometry": [
+    { "lat": 35.0777471, "lon": 129.0452615 },
+    { "lat": 35.0777685, "lon": 129.0452807 },
+    { "lat": 35.0777471, "lon": 129.0453116 },
+    { "lat": 35.0777603, "lon": 129.0453243 },
+    { "lat": 35.0777807, "lon": 129.0453917 },
+    { "lat": 35.0778020, "lon": 129.0454618 },
+    { "lat": 35.0777863, "lon": 129.0454829 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143806066,
+  "bounds": {
+    "minlat": 35.0754486,
+    "minlon": 129.0473203,
+    "maxlat": 35.0757776,
+    "maxlon": 129.0480206
+  },
+  "geometry": [
+    { "lat": 35.0757595, "lon": 129.0473203 },
+    { "lat": 35.0757776, "lon": 129.0473474 },
+    { "lat": 35.0756427, "lon": 129.0477529 },
+    { "lat": 35.0756604, "lon": 129.0477869 },
+    { "lat": 35.0755770, "lon": 129.0478429 },
+    { "lat": 35.0755441, "lon": 129.0478510 },
+    { "lat": 35.0754486, "lon": 129.0479136 },
+    { "lat": 35.0754585, "lon": 129.0480206 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "yes",
+    "handrail:right": "yes",
+    "highway": "steps",
+    "name": "갈맷길"
+  }
+},
+{
+  "type": "way",
+  "id": 1143806067,
+  "bounds": {
+    "minlat": 35.0755452,
+    "minlon": 129.0479827,
+    "maxlat": 35.0756450,
+    "maxlon": 129.0481272
+  },
+  "geometry": [
+    { "lat": 35.0756450, "lon": 129.0481272 },
+    { "lat": 35.0755872, "lon": 129.0480702 },
+    { "lat": 35.0755467, "lon": 129.0479890 },
+    { "lat": 35.0755452, "lon": 129.0479827 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143814107,
+  "bounds": {
+    "minlat": 35.0758541,
+    "minlon": 129.0483507,
+    "maxlat": 35.0758995,
+    "maxlon": 129.0483800
+  },
+  "geometry": [
+    { "lat": 35.0758541, "lon": 129.0483552 },
+    { "lat": 35.0758788, "lon": 129.0483800 },
+    { "lat": 35.0758995, "lon": 129.0483507 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1143814108,
+  "bounds": {
+    "minlat": 35.0758731,
+    "minlon": 129.0483043,
+    "maxlat": 35.0759436,
+    "maxlon": 129.0483507
+  },
+  "geometry": [
+    { "lat": 35.0758731, "lon": 129.0483224 },
+    { "lat": 35.0758995, "lon": 129.0483507 },
+    { "lat": 35.0759340, "lon": 129.0483043 },
+    { "lat": 35.0759436, "lon": 129.0483143 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1143814112,
+  "bounds": {
+    "minlat": 35.0757946,
+    "minlon": 129.0483727,
+    "maxlat": 35.0758506,
+    "maxlon": 129.0484273
+  },
+  "geometry": [
+    { "lat": 35.0757946, "lon": 129.0484273 },
+    { "lat": 35.0758314, "lon": 129.0483727 },
+    { "lat": 35.0758506, "lon": 129.0483921 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143814114,
+  "bounds": {
+    "minlat": 35.0756755,
+    "minlon": 129.0484498,
+    "maxlat": 35.0757326,
+    "maxlon": 129.0485705
+  },
+  "geometry": [
+    { "lat": 35.0756755, "lon": 129.0485705 },
+    { "lat": 35.0757216, "lon": 129.0484498 },
+    { "lat": 35.0757326, "lon": 129.0484579 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1143972899,
+  "bounds": {
+    "minlat": 35.0764092,
+    "minlon": 129.0473293,
+    "maxlat": 35.0765146,
+    "maxlon": 129.0475130
+  },
+  "geometry": [
+    { "lat": 35.0764092, "lon": 129.0473293 },
+    { "lat": 35.0765146, "lon": 129.0475130 }
+  ],
+  "tags": {
+    "footway": "alley",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1144379203,
+  "bounds": {
+    "minlat": 35.0868001,
+    "minlon": 129.0038936,
+    "maxlat": 35.0869044,
+    "maxlon": 129.0039603
+  },
+  "geometry": [
+    { "lat": 35.0869044, "lon": 129.0038936 },
+    { "lat": 35.0868586, "lon": 129.0039603 },
+    { "lat": 35.0868001, "lon": 129.0038963 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1145572022,
+  "bounds": {
+    "minlat": 35.0810442,
+    "minlon": 129.0413216,
+    "maxlat": 35.0811054,
+    "maxlon": 129.0413694
+  },
+  "geometry": [
+    { "lat": 35.0810790, "lon": 129.0413216 },
+    { "lat": 35.0810442, "lon": 129.0413540 },
+    { "lat": 35.0810547, "lon": 129.0413694 },
+    { "lat": 35.0811054, "lon": 129.0413230 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1147086914,
+  "bounds": {
+    "minlat": 35.0979741,
+    "minlon": 129.0087760,
+    "maxlat": 35.0984110,
+    "maxlon": 129.0093883
+  },
+  "geometry": [
+    { "lat": 35.0979741, "lon": 129.0093883 },
+    { "lat": 35.0979835, "lon": 129.0093559 },
+    { "lat": 35.0980307, "lon": 129.0092922 },
+    { "lat": 35.0980590, "lon": 129.0092513 },
+    { "lat": 35.0980941, "lon": 129.0092005 },
+    { "lat": 35.0981055, "lon": 129.0091444 },
+    { "lat": 35.0981530, "lon": 129.0091225 },
+    { "lat": 35.0982172, "lon": 129.0090394 },
+    { "lat": 35.0982238, "lon": 129.0090032 },
+    { "lat": 35.0982688, "lon": 129.0089683 },
+    { "lat": 35.0983193, "lon": 129.0089120 },
+    { "lat": 35.0983566, "lon": 129.0088543 },
+    { "lat": 35.0984110, "lon": 129.0087760 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "ramp": "no",
+    "width": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1147086915,
+  "bounds": {
+    "minlat": 35.0981473,
+    "minlon": 129.0095706,
+    "maxlat": 35.0982567,
+    "maxlon": 129.0101971
+  },
+  "geometry": [
+    { "lat": 35.0981473, "lon": 129.0095706 },
+    { "lat": 35.0981643, "lon": 129.0096379 },
+    { "lat": 35.0981992, "lon": 129.0098013 },
+    { "lat": 35.0982189, "lon": 129.0098749 },
+    { "lat": 35.0982339, "lon": 129.0099356 },
+    { "lat": 35.0982432, "lon": 129.0099919 },
+    { "lat": 35.0982429, "lon": 129.0100454 },
+    { "lat": 35.0982452, "lon": 129.0101394 },
+    { "lat": 35.0982515, "lon": 129.0101818 },
+    { "lat": 35.0982567, "lon": 129.0101971 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "up",
+    "ramp": "no",
+    "surface": "concrete",
+    "tactile_paving": "no",
+    "width": "1.3"
+  }
+},
+{
+  "type": "way",
+  "id": 1147810231,
+  "bounds": {
+    "minlat": 35.0963945,
+    "minlon": 129.0083846,
+    "maxlat": 35.0965717,
+    "maxlon": 129.0090619
+  },
+  "geometry": [
+    { "lat": 35.0963945, "lon": 129.0090619 },
+    { "lat": 35.0964444, "lon": 129.0089301 },
+    { "lat": 35.0964627, "lon": 129.0088816 },
+    { "lat": 35.0964712, "lon": 129.0088482 },
+    { "lat": 35.0964749, "lon": 129.0088224 },
+    { "lat": 35.0964873, "lon": 129.0087665 },
+    { "lat": 35.0964940, "lon": 129.0087417 },
+    { "lat": 35.0965055, "lon": 129.0086542 },
+    { "lat": 35.0965291, "lon": 129.0085948 },
+    { "lat": 35.0965422, "lon": 129.0085392 },
+    { "lat": 35.0965475, "lon": 129.0085224 },
+    { "lat": 35.0965508, "lon": 129.0084471 },
+    { "lat": 35.0965717, "lon": 129.0083846 }
+  ],
+  "tags": {
+    "footway": "alley",
+    "highway": "steps",
+    "name": "148계단"
+  }
+},
+{
+  "type": "way",
+  "id": 1164120417,
+  "bounds": {
+    "minlat": 35.1285852,
+    "minlon": 129.0737797,
+    "maxlat": 35.1286455,
+    "maxlon": 129.0744827
+  },
+  "geometry": [
+    { "lat": 35.1285937, "lon": 129.0737797 },
+    { "lat": 35.1286455, "lon": 129.0740004 },
+    { "lat": 35.1286387, "lon": 129.0741581 },
+    { "lat": 35.1286416, "lon": 129.0743328 },
+    { "lat": 35.1285852, "lon": 129.0744827 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "survey 2023-04-20"
+  }
+},
+{
+  "type": "way",
+  "id": 1164120418,
+  "bounds": {
+    "minlat": 35.1268478,
+    "minlon": 129.0742790,
+    "maxlat": 35.1275854,
+    "maxlon": 129.0743447
+  },
+  "geometry": [
+    { "lat": 35.1268478, "lon": 129.0743447 },
+    { "lat": 35.1272625, "lon": 129.0743078 },
+    { "lat": 35.1275854, "lon": 129.0742790 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "survey 2023-04-20"
+  }
+},
+{
+  "type": "way",
+  "id": 1164120419,
+  "bounds": {
+    "minlat": 35.1269772,
+    "minlon": 129.0736792,
+    "maxlat": 35.1275626,
+    "maxlon": 129.0738115
+  },
+  "geometry": [
+    { "lat": 35.1269772, "lon": 129.0736792 },
+    { "lat": 35.1273295, "lon": 129.0737588 },
+    { "lat": 35.1275626, "lon": 129.0738115 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "survey 2023-04-20"
+  }
+},
+{
+  "type": "way",
+  "id": 1165025712,
+  "bounds": {
+    "minlat": 35.1665622,
+    "minlon": 129.1195294,
+    "maxlat": 35.1666459,
+    "maxlon": 129.1201730
+  },
+  "geometry": [
+    { "lat": 35.1665622, "lon": 129.1195294 },
+    { "lat": 35.1666173, "lon": 129.1199564 },
+    { "lat": 35.1666459, "lon": 129.1201730 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "survey 2023-04-24"
+  }
+},
+{
+  "type": "way",
+  "id": 1165025715,
+  "bounds": {
+    "minlat": 35.1653009,
+    "minlon": 129.1199683,
+    "maxlat": 35.1653766,
+    "maxlon": 129.1204021
+  },
+  "geometry": [
+    { "lat": 35.1653009, "lon": 129.1199683 },
+    { "lat": 35.1653589, "lon": 129.1203009 },
+    { "lat": 35.1653766, "lon": 129.1204021 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "source": "survey 2023-04-24"
+  }
+},
+{
+  "type": "way",
+  "id": 1181908010,
+  "bounds": {
+    "minlat": 35.1394957,
+    "minlon": 129.1038049,
+    "maxlat": 35.1396821,
+    "maxlon": 129.1039158
+  },
+  "geometry": [
+    { "lat": 35.1396821, "lon": 129.1038049 },
+    { "lat": 35.1394957, "lon": 129.1039158 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1221317237,
+  "bounds": {
+    "minlat": 35.1042686,
+    "minlon": 128.9819327,
+    "maxlat": 35.1043288,
+    "maxlon": 128.9820612
+  },
+  "geometry": [
+    { "lat": 35.1043288, "lon": 128.9820612 },
+    { "lat": 35.1042686, "lon": 128.9819327 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1223160879,
+  "bounds": {
+    "minlat": 35.1357013,
+    "minlon": 129.0603645,
+    "maxlat": 35.1357188,
+    "maxlon": 129.0604012
+  },
+  "geometry": [
+    { "lat": 35.1357013, "lon": 129.0603645 },
+    { "lat": 35.1357188, "lon": 129.0604012 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1235558621,
+  "bounds": {
+    "minlat": 35.1428586,
+    "minlon": 129.1111768,
+    "maxlat": 35.1428606,
+    "maxlon": 129.1112661
+  },
+  "geometry": [
+    { "lat": 35.1428606, "lon": 129.1111768 },
+    { "lat": 35.1428586, "lon": 129.1112661 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1237876865,
+  "bounds": {
+    "minlat": 35.1314777,
+    "minlon": 129.1028129,
+    "maxlat": 35.1314884,
+    "maxlon": 129.1029559
+  },
+  "geometry": [
+    { "lat": 35.1314884, "lon": 129.1029559 },
+    { "lat": 35.1314777, "lon": 129.1028129 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1237876867,
+  "bounds": {
+    "minlat": 35.1313368,
+    "minlon": 129.1035560,
+    "maxlat": 35.1314887,
+    "maxlon": 129.1035734
+  },
+  "geometry": [
+    { "lat": 35.1313368, "lon": 129.1035734 },
+    { "lat": 35.1314887, "lon": 129.1035560 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1239430666,
+  "bounds": {
+    "minlat": 35.0920562,
+    "minlon": 129.0481611,
+    "maxlat": 35.0922851,
+    "maxlon": 129.0484498
+  },
+  "geometry": [
+    { "lat": 35.0922851, "lon": 129.0481611 },
+    { "lat": 35.0922463, "lon": 129.0482976 },
+    { "lat": 35.0922013, "lon": 129.0482640 },
+    { "lat": 35.0921240, "lon": 129.0484498 },
+    { "lat": 35.0920899, "lon": 129.0483787 },
+    { "lat": 35.0920562, "lon": 129.0483983 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366819,
+  "bounds": {
+    "minlat": 35.1542315,
+    "minlon": 129.1015491,
+    "maxlat": 35.1542385,
+    "maxlon": 129.1016199
+  },
+  "geometry": [
+    { "lat": 35.1542315, "lon": 129.1016199 },
+    { "lat": 35.1542385, "lon": 129.1015491 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366829,
+  "bounds": {
+    "minlat": 35.1497599,
+    "minlon": 129.1047277,
+    "maxlat": 35.1509830,
+    "maxlon": 129.1050491
+  },
+  "geometry": [
+    { "lat": 35.1497599, "lon": 129.1049825 },
+    { "lat": 35.1499859, "lon": 129.1050410 },
+    { "lat": 35.1502294, "lon": 129.1050491 },
+    { "lat": 35.1502868, "lon": 129.1050256 },
+    { "lat": 35.1503982, "lon": 129.1049801 },
+    { "lat": 35.1507059, "lon": 129.1048148 },
+    { "lat": 35.1509399, "lon": 129.1047433 },
+    { "lat": 35.1509830, "lon": 129.1047277 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "no",
+    "ramp": "no",
+    "stroller": "no",
+    "surface": "wood",
+    "width": "1.1"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366832,
+  "bounds": {
+    "minlat": 35.1493618,
+    "minlon": 129.1049159,
+    "maxlat": 35.1493983,
+    "maxlon": 129.1049538
+  },
+  "geometry": [
+    { "lat": 35.1493618, "lon": 129.1049538 },
+    { "lat": 35.1493983, "lon": 129.1049159 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "ramp": "no",
+    "stroller": "no",
+    "surface": "wood",
+    "width": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366833,
+  "bounds": {
+    "minlat": 35.1541750,
+    "minlon": 129.1026296,
+    "maxlat": 35.1542502,
+    "maxlon": 129.1026312
+  },
+  "geometry": [
+    { "lat": 35.1542502, "lon": 129.1026312 },
+    { "lat": 35.1541750, "lon": 129.1026296 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366837,
+  "bounds": {
+    "minlat": 35.1536472,
+    "minlon": 129.1001335,
+    "maxlat": 35.1539100,
+    "maxlon": 129.1012445
+  },
+  "geometry": [
+    { "lat": 35.1536472, "lon": 129.1012445 },
+    { "lat": 35.1536845, "lon": 129.1011800 },
+    { "lat": 35.1537491, "lon": 129.1011412 },
+    { "lat": 35.1537563, "lon": 129.1010061 },
+    { "lat": 35.1537652, "lon": 129.1007700 },
+    { "lat": 35.1537890, "lon": 129.1004746 },
+    { "lat": 35.1538244, "lon": 129.1003448 },
+    { "lat": 35.1538735, "lon": 129.1003141 },
+    { "lat": 35.1539061, "lon": 129.1002584 },
+    { "lat": 35.1539100, "lon": 129.1001937 },
+    { "lat": 35.1539071, "lon": 129.1001335 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "no",
+    "ramp": "no",
+    "stroller": "no",
+    "surface": "wood",
+    "width": "1.1"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366840,
+  "bounds": {
+    "minlat": 35.1491026,
+    "minlon": 129.1051812,
+    "maxlat": 35.1492185,
+    "maxlon": 129.1053772
+  },
+  "geometry": [
+    { "lat": 35.1491026, "lon": 129.1053772 },
+    { "lat": 35.1492185, "lon": 129.1051812 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "ramp": "no",
+    "stroller": "no",
+    "surface": "wood",
+    "width": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366841,
+  "bounds": {
+    "minlat": 35.1541224,
+    "minlon": 129.1032206,
+    "maxlat": 35.1542440,
+    "maxlon": 129.1033116
+  },
+  "geometry": [
+    { "lat": 35.1542440, "lon": 129.1032206 },
+    { "lat": 35.1542068, "lon": 129.1032520 },
+    { "lat": 35.1541713, "lon": 129.1032765 },
+    { "lat": 35.1541224, "lon": 129.1033116 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366848,
+  "bounds": {
+    "minlat": 35.1535255,
+    "minlon": 129.1013999,
+    "maxlat": 35.1535957,
+    "maxlon": 129.1014040
+  },
+  "geometry": [
+    { "lat": 35.1535255, "lon": 129.1013999 },
+    { "lat": 35.1535957, "lon": 129.1014040 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "steps",
+    "lit": "no",
+    "sac_scale": "hiking",
+    "surface": "rock",
+    "width": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366849,
+  "bounds": {
+    "minlat": 35.1544016,
+    "minlon": 129.1014028,
+    "maxlat": 35.1545998,
+    "maxlon": 129.1016867
+  },
+  "geometry": [
+    { "lat": 35.1544016, "lon": 129.1016867 },
+    { "lat": 35.1545998, "lon": 129.1014028 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366850,
+  "bounds": {
+    "minlat": 35.1490109,
+    "minlon": 129.1054406,
+    "maxlat": 35.1490652,
+    "maxlon": 129.1055079
+  },
+  "geometry": [
+    { "lat": 35.1490109, "lon": 129.1055079 },
+    { "lat": 35.1490652, "lon": 129.1054406 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "ramp": "no",
+    "stroller": "no",
+    "surface": "wood",
+    "width": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366855,
+  "bounds": {
+    "minlat": 35.1542859,
+    "minlon": 129.1023859,
+    "maxlat": 35.1543607,
+    "maxlon": 129.1024367
+  },
+  "geometry": [
+    { "lat": 35.1543607, "lon": 129.1024367 },
+    { "lat": 35.1543215, "lon": 129.1024138 },
+    { "lat": 35.1543258, "lon": 129.1023968 },
+    { "lat": 35.1542859, "lon": 129.1023859 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1276366858,
+  "bounds": {
+    "minlat": 35.1543067,
+    "minlon": 129.1029751,
+    "maxlat": 35.1543578,
+    "maxlon": 129.1030498
+  },
+  "geometry": [
+    { "lat": 35.1543067, "lon": 129.1030498 },
+    { "lat": 35.1543578, "lon": 129.1029751 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1276721507,
+  "bounds": {
+    "minlat": 35.1072668,
+    "minlon": 129.0089787,
+    "maxlat": 35.1072996,
+    "maxlon": 129.0090508
+  },
+  "geometry": [
+    { "lat": 35.1072996, "lon": 129.0089787 },
+    { "lat": 35.1072668, "lon": 129.0090508 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1276721523,
+  "bounds": {
+    "minlat": 35.1076522,
+    "minlon": 129.0086113,
+    "maxlat": 35.1078181,
+    "maxlon": 129.0090078
+  },
+  "geometry": [
+    { "lat": 35.1076522, "lon": 129.0086113 },
+    { "lat": 35.1077533, "lon": 129.0086940 },
+    { "lat": 35.1077591, "lon": 129.0087196 },
+    { "lat": 35.1077281, "lon": 129.0087403 },
+    { "lat": 35.1077268, "lon": 129.0087958 },
+    { "lat": 35.1077730, "lon": 129.0088277 },
+    { "lat": 35.1077556, "lon": 129.0088761 },
+    { "lat": 35.1078181, "lon": 129.0089288 },
+    { "lat": 35.1078170, "lon": 129.0090078 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "surface": "wood",
+    "width": "1.5"
+  }
+},
+{
+  "type": "way",
+  "id": 1276721528,
+  "bounds": {
+    "minlat": 35.1076232,
+    "minlon": 129.0079734,
+    "maxlat": 35.1076718,
+    "maxlon": 129.0080150
+  },
+  "geometry": [
+    { "lat": 35.1076718, "lon": 129.0079734 },
+    { "lat": 35.1076232, "lon": 129.0080150 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "sac_scale": "hiking",
+    "surface": "concrete",
+    "width": "1.2"
+  }
+},
+{
+  "type": "way",
+  "id": 1276721543,
+  "bounds": {
+    "minlat": 35.0943922,
+    "minlon": 129.0043978,
+    "maxlat": 35.0944044,
+    "maxlon": 129.0044463
+  },
+  "geometry": [
+    { "lat": 35.0944044, "lon": 129.0043978 },
+    { "lat": 35.0943922, "lon": 129.0044463 }
+  ],
+  "tags": {
+    "bicycle": "dismount",
+    "foot": "yes",
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "down",
+    "smoothness": "intermediate",
+    "step_count": "8",
+    "surface": "rock",
+    "width": "0.8"
+  }
+},
+{
+  "type": "way",
+  "id": 1276721550,
+  "bounds": {
+    "minlat": 35.1064590,
+    "minlon": 129.0093429,
+    "maxlat": 35.1072430,
+    "maxlon": 129.0099841
+  },
+  "geometry": [
+    { "lat": 35.1072430, "lon": 129.0094081 },
+    { "lat": 35.1072338, "lon": 129.0094531 },
+    { "lat": 35.1071675, "lon": 129.0094388 },
+    { "lat": 35.1071313, "lon": 129.0093429 },
+    { "lat": 35.1070632, "lon": 129.0094209 },
+    { "lat": 35.1069624, "lon": 129.0094066 },
+    { "lat": 35.1068547, "lon": 129.0094134 },
+    { "lat": 35.1068753, "lon": 129.0094855 },
+    { "lat": 35.1067932, "lon": 129.0094709 },
+    { "lat": 35.1067855, "lon": 129.0095379 },
+    { "lat": 35.1067429, "lon": 129.0095727 },
+    { "lat": 35.1066336, "lon": 129.0096641 },
+    { "lat": 35.1066081, "lon": 129.0098577 },
+    { "lat": 35.1064590, "lon": 129.0099841 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "up",
+    "name": "낙동정맥",
+    "surface": "wood",
+    "width": "1.3"
+  }
+},
+{
+  "type": "way",
+  "id": 1276721552,
+  "bounds": {
+    "minlat": 35.1079196,
+    "minlon": 129.0076780,
+    "maxlat": 35.1080373,
+    "maxlon": 129.0077563
+  },
+  "geometry": [
+    { "lat": 35.1080373, "lon": 129.0076780 },
+    { "lat": 35.1079196, "lon": 129.0077563 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "낙동정맥",
+    "sac_scale": "hiking"
+  }
+},
+{
+  "type": "way",
+  "id": 1276751456,
+  "bounds": {
+    "minlat": 35.1153130,
+    "minlon": 129.0054944,
+    "maxlat": 35.1156380,
+    "maxlon": 129.0060128
+  },
+  "geometry": [
+    { "lat": 35.1153130, "lon": 129.0060128 },
+    { "lat": 35.1154755, "lon": 129.0058093 },
+    { "lat": 35.1156380, "lon": 129.0054944 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "surface": "concrete",
+    "width": "1.1"
+  }
+},
+{
+  "type": "way",
+  "id": 1276751472,
+  "bounds": {
+    "minlat": 35.1156380,
+    "minlon": 129.0050156,
+    "maxlat": 35.1158247,
+    "maxlon": 129.0054944
+  },
+  "geometry": [
+    { "lat": 35.1156380, "lon": 129.0054944 },
+    { "lat": 35.1157376, "lon": 129.0053544 },
+    { "lat": 35.1157510, "lon": 129.0053161 },
+    { "lat": 35.1157340, "lon": 129.0052522 },
+    { "lat": 35.1157868, "lon": 129.0052178 },
+    { "lat": 35.1158247, "lon": 129.0051506 },
+    { "lat": 35.1158226, "lon": 129.0050484 },
+    { "lat": 35.1157999, "lon": 129.0050156 }
+  ],
+  "tags": {
+    "handrail": "no",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "surface": "concrete",
+    "width": "1.6"
+  }
+},
+{
+  "type": "way",
+  "id": 1276751477,
+  "bounds": {
+    "minlat": 35.1158226,
+    "minlon": 129.0050484,
+    "maxlat": 35.1160522,
+    "maxlon": 129.0054171
+  },
+  "geometry": [
+    { "lat": 35.1160522, "lon": 129.0054171 },
+    { "lat": 35.1158226, "lon": 129.0050484 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "sac_scale": "mountain_hiking",
+    "surface": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 1279553537,
+  "bounds": {
+    "minlat": 35.1163132,
+    "minlon": 129.0480050,
+    "maxlat": 35.1164100,
+    "maxlon": 129.0480923
+  },
+  "geometry": [
+    { "lat": 35.1164100, "lon": 129.0480923 },
+    { "lat": 35.1163132, "lon": 129.0480050 }
+  ],
+  "tags": {
+    "conveying": "yes",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1280497037,
+  "bounds": {
+    "minlat": 35.0706430,
+    "minlon": 129.0182850,
+    "maxlat": 35.0709111,
+    "maxlon": 129.0187416
+  },
+  "geometry": [
+    { "lat": 35.0709111, "lon": 129.0187416 },
+    { "lat": 35.0708708, "lon": 129.0186404 },
+    { "lat": 35.0708691, "lon": 129.0186058 },
+    { "lat": 35.0708676, "lon": 129.0185747 },
+    { "lat": 35.0706430, "lon": 129.0184683 },
+    { "lat": 35.0707296, "lon": 129.0182850 }
+  ],
+  "tags": {
+    "access": "yes",
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "step_count": "112",
+    "surface": "concrete",
+    "width": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1292428114,
+  "bounds": {
+    "minlat": 35.1614157,
+    "minlon": 129.1041633,
+    "maxlat": 35.1614287,
+    "maxlon": 129.1042451
+  },
+  "geometry": [
+    { "lat": 35.1614287, "lon": 129.1041633 },
+    { "lat": 35.1614157, "lon": 129.1042451 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1292428128,
+  "bounds": {
+    "minlat": 35.1620532,
+    "minlon": 129.1064619,
+    "maxlat": 35.1620598,
+    "maxlon": 129.1064972
+  },
+  "geometry": [
+    { "lat": 35.1620532, "lon": 129.1064972 },
+    { "lat": 35.1620598, "lon": 129.1064619 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1292428132,
+  "bounds": {
+    "minlat": 35.1621496,
+    "minlon": 129.1059147,
+    "maxlat": 35.1621610,
+    "maxlon": 129.1059764
+  },
+  "geometry": [
+    { "lat": 35.1621496, "lon": 129.1059764 },
+    { "lat": 35.1621610, "lon": 129.1059147 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1292428133,
+  "bounds": {
+    "minlat": 35.1622020,
+    "minlon": 129.1056106,
+    "maxlat": 35.1622173,
+    "maxlon": 129.1056934
+  },
+  "geometry": [
+    { "lat": 35.1622020, "lon": 129.1056934 },
+    { "lat": 35.1622173, "lon": 129.1056106 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1292554768,
+  "bounds": {
+    "minlat": 35.1561083,
+    "minlon": 129.1035906,
+    "maxlat": 35.1561412,
+    "maxlon": 129.1040909
+  },
+  "geometry": [
+    { "lat": 35.1561412, "lon": 129.1040909 },
+    { "lat": 35.1561083, "lon": 129.1035906 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "service": "parking_aisle"
+  }
+},
+{
+  "type": "way",
+  "id": 1292554771,
+  "bounds": {
+    "minlat": 35.1555107,
+    "minlon": 129.1004952,
+    "maxlat": 35.1556431,
+    "maxlon": 129.1005326
+  },
+  "geometry": [
+    { "lat": 35.1556431, "lon": 129.1005161 },
+    { "lat": 35.1556187, "lon": 129.1005071 },
+    { "lat": 35.1555708, "lon": 129.1005326 },
+    { "lat": 35.1555107, "lon": 129.1004952 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1292591743,
+  "bounds": {
+    "minlat": 35.0989334,
+    "minlon": 129.0334690,
+    "maxlat": 35.0994899,
+    "maxlon": 129.0335395
+  },
+  "geometry": [
+    { "lat": 35.0989334, "lon": 129.0335395 },
+    { "lat": 35.0989507, "lon": 129.0335233 },
+    { "lat": 35.0994708, "lon": 129.0334690 },
+    { "lat": 35.0994899, "lon": 129.0334872 }
+  ],
+  "tags": {
+    "conveying": "forward",
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1293466493,
+  "bounds": {
+    "minlat": 35.1570643,
+    "minlon": 129.0820336,
+    "maxlat": 35.1571111,
+    "maxlon": 129.0821012
+  },
+  "geometry": [
+    { "lat": 35.1570643, "lon": 129.0821012 },
+    { "lat": 35.1571111, "lon": 129.0820336 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1293466500,
+  "bounds": {
+    "minlat": 35.1579146,
+    "minlon": 129.0827042,
+    "maxlat": 35.1580112,
+    "maxlon": 129.0827388
+  },
+  "geometry": [
+    { "lat": 35.1580112, "lon": 129.0827350 },
+    { "lat": 35.1579911, "lon": 129.0827388 },
+    { "lat": 35.1579720, "lon": 129.0827379 },
+    { "lat": 35.1579529, "lon": 129.0827332 },
+    { "lat": 35.1579360, "lon": 129.0827239 },
+    { "lat": 35.1579238, "lon": 129.0827145 },
+    { "lat": 35.1579146, "lon": 129.0827042 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1293466501,
+  "bounds": {
+    "minlat": 35.1578168,
+    "minlon": 129.0825490,
+    "maxlat": 35.1578252,
+    "maxlon": 129.0826612
+  },
+  "geometry": [
+    { "lat": 35.1578252, "lon": 129.0825490 },
+    { "lat": 35.1578190, "lon": 129.0825705 },
+    { "lat": 35.1578168, "lon": 129.0825985 },
+    { "lat": 35.1578175, "lon": 129.0826229 },
+    { "lat": 35.1578198, "lon": 129.0826453 },
+    { "lat": 35.1578223, "lon": 129.0826612 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1293466502,
+  "bounds": {
+    "minlat": 35.1580309,
+    "minlon": 129.0827968,
+    "maxlat": 35.1580867,
+    "maxlon": 129.0828551
+  },
+  "geometry": [
+    { "lat": 35.1580867, "lon": 129.0827968 },
+    { "lat": 35.1580742, "lon": 129.0828103 },
+    { "lat": 35.1580610, "lon": 129.0828208 },
+    { "lat": 35.1580502, "lon": 129.0828286 },
+    { "lat": 35.1580425, "lon": 129.0828324 },
+    { "lat": 35.1580470, "lon": 129.0828474 },
+    { "lat": 35.1580309, "lon": 129.0828551 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1305528173,
+  "bounds": {
+    "minlat": 35.1151815,
+    "minlon": 129.0404959,
+    "maxlat": 35.1153535,
+    "maxlon": 129.0407551
+  },
+  "geometry": [
+    { "lat": 35.1151815, "lon": 129.0407551 },
+    { "lat": 35.1152041, "lon": 129.0406720 },
+    { "lat": 35.1152925, "lon": 129.0407098 },
+    { "lat": 35.1153535, "lon": 129.0404959 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1305528174,
+  "bounds": {
+    "minlat": 35.1149371,
+    "minlon": 129.0403784,
+    "maxlat": 35.1149856,
+    "maxlon": 129.0406152
+  },
+  "geometry": [
+    { "lat": 35.1149488, "lon": 129.0406152 },
+    { "lat": 35.1149856, "lon": 129.0404793 },
+    { "lat": 35.1149371, "lon": 129.0404595 },
+    { "lat": 35.1149595, "lon": 129.0403784 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1305733195,
+  "bounds": {
+    "minlat": 35.1160893,
+    "minlon": 129.0404046,
+    "maxlat": 35.1161237,
+    "maxlon": 129.0404334
+  },
+  "geometry": [
+    { "lat": 35.1161237, "lon": 129.0404334 },
+    { "lat": 35.1160893, "lon": 129.0404176 },
+    { "lat": 35.1160933, "lon": 129.0404046 },
+    { "lat": 35.1161196, "lon": 129.0404165 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1305733196,
+  "bounds": {
+    "minlat": 35.1160825,
+    "minlon": 129.0404141,
+    "maxlat": 35.1161196,
+    "maxlon": 129.0404285
+  },
+  "geometry": [
+    { "lat": 35.1161196, "lon": 129.0404165 },
+    { "lat": 35.1161154, "lon": 129.0404285 },
+    { "lat": 35.1160825, "lon": 129.0404141 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1308609428,
+  "bounds": {
+    "minlat": 35.1421948,
+    "minlon": 129.0901969,
+    "maxlat": 35.1421993,
+    "maxlon": 129.0904010
+  },
+  "geometry": [
+    { "lat": 35.1421948, "lon": 129.0901969 },
+    { "lat": 35.1421993, "lon": 129.0904010 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480756,
+  "bounds": {
+    "minlat": 35.1157861,
+    "minlon": 129.0239552,
+    "maxlat": 35.1160296,
+    "maxlon": 129.0243897
+  },
+  "geometry": [
+    { "lat": 35.1157861, "lon": 129.0239552 },
+    { "lat": 35.1159145, "lon": 129.0242274 },
+    { "lat": 35.1160296, "lon": 129.0243897 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480757,
+  "bounds": {
+    "minlat": 35.1160296,
+    "minlon": 129.0243897,
+    "maxlat": 35.1163039,
+    "maxlon": 129.0247183
+  },
+  "geometry": [
+    { "lat": 35.1163039, "lon": 129.0247183 },
+    { "lat": 35.1160296, "lon": 129.0243897 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480758,
+  "bounds": {
+    "minlat": 35.1156967,
+    "minlon": 129.0238826,
+    "maxlat": 35.1161235,
+    "maxlon": 129.0240231
+  },
+  "geometry": [
+    { "lat": 35.1156967, "lon": 129.0238826 },
+    { "lat": 35.1157861, "lon": 129.0239552 },
+    { "lat": 35.1159408, "lon": 129.0240182 },
+    { "lat": 35.1161235, "lon": 129.0240231 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480766,
+  "bounds": {
+    "minlat": 35.1161004,
+    "minlon": 129.0206604,
+    "maxlat": 35.1164847,
+    "maxlon": 129.0210355
+  },
+  "geometry": [
+    { "lat": 35.1161004, "lon": 129.0206604 },
+    { "lat": 35.1164847, "lon": 129.0210355 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "ramp": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480767,
+  "bounds": {
+    "minlat": 35.1156532,
+    "minlon": 129.0226528,
+    "maxlat": 35.1160174,
+    "maxlon": 129.0230419
+  },
+  "geometry": [
+    { "lat": 35.1160174, "lon": 129.0230419 },
+    { "lat": 35.1158464, "lon": 129.0227871 },
+    { "lat": 35.1156532, "lon": 129.0226528 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480769,
+  "bounds": {
+    "minlat": 35.1137209,
+    "minlon": 129.0253224,
+    "maxlat": 35.1143073,
+    "maxlon": 129.0261425
+  },
+  "geometry": [
+    { "lat": 35.1137209, "lon": 129.0253224 },
+    { "lat": 35.1138817, "lon": 129.0255507 },
+    { "lat": 35.1139952, "lon": 129.0257119 },
+    { "lat": 35.1141164, "lon": 129.0258791 },
+    { "lat": 35.1143073, "lon": 129.0261425 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480770,
+  "bounds": {
+    "minlat": 35.1089136,
+    "minlon": 129.0306521,
+    "maxlat": 35.1091053,
+    "maxlon": 129.0310418
+  },
+  "geometry": [
+    { "lat": 35.1089136, "lon": 129.0306521 },
+    { "lat": 35.1091053, "lon": 129.0310418 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로361번길",
+    "name:en": "Mangyang-ro 361beon-gil",
+    "name:ko": "망양로361번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480771,
+  "bounds": {
+    "minlat": 35.1091258,
+    "minlon": 129.0304907,
+    "maxlat": 35.1093305,
+    "maxlon": 129.0308833
+  },
+  "geometry": [
+    { "lat": 35.1091258, "lon": 129.0304907 },
+    { "lat": 35.1093305, "lon": 129.0308833 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로361번길",
+    "name:en": "Mangyang-ro 361beon-gil",
+    "name:ko": "망양로361번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480772,
+  "bounds": {
+    "minlat": 35.1091676,
+    "minlon": 129.0300168,
+    "maxlat": 35.1093379,
+    "maxlon": 129.0303294
+  },
+  "geometry": [
+    { "lat": 35.1093379, "lon": 129.0303294 },
+    { "lat": 35.1091676, "lon": 129.0300168 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로361번길",
+    "name:en": "Mangyang-ro 361beon-gil",
+    "name:ko": "망양로361번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480774,
+  "bounds": {
+    "minlat": 35.1102230,
+    "minlon": 129.0282440,
+    "maxlat": 35.1102965,
+    "maxlon": 129.0282789
+  },
+  "geometry": [
+    { "lat": 35.1102965, "lon": 129.0282789 },
+    { "lat": 35.1102230, "lon": 129.0282440 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "ramp": "no",
+    "step_count": "19"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480778,
+  "bounds": {
+    "minlat": 35.1104281,
+    "minlon": 129.0283366,
+    "maxlat": 35.1105839,
+    "maxlon": 129.0283915
+  },
+  "geometry": [
+    { "lat": 35.1105839, "lon": 129.0283915 },
+    { "lat": 35.1104281, "lon": 129.0283366 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "ramp": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480794,
+  "bounds": {
+    "minlat": 35.1143830,
+    "minlon": 129.0281756,
+    "maxlat": 35.1150676,
+    "maxlon": 129.0282440
+  },
+  "geometry": [
+    { "lat": 35.1150676, "lon": 129.0281756 },
+    { "lat": 35.1150249, "lon": 129.0281799 },
+    { "lat": 35.1149763, "lon": 129.0281847 },
+    { "lat": 35.1149352, "lon": 129.0281888 },
+    { "lat": 35.1148996, "lon": 129.0281924 },
+    { "lat": 35.1148555, "lon": 129.0281968 },
+    { "lat": 35.1148212, "lon": 129.0282002 },
+    { "lat": 35.1147837, "lon": 129.0282040 },
+    { "lat": 35.1147527, "lon": 129.0282071 },
+    { "lat": 35.1147165, "lon": 129.0282107 },
+    { "lat": 35.1146910, "lon": 129.0282132 },
+    { "lat": 35.1146499, "lon": 129.0282173 },
+    { "lat": 35.1146245, "lon": 129.0282199 },
+    { "lat": 35.1145921, "lon": 129.0282231 },
+    { "lat": 35.1145709, "lon": 129.0282252 },
+    { "lat": 35.1145346, "lon": 129.0282289 },
+    { "lat": 35.1145124, "lon": 129.0282311 },
+    { "lat": 35.1143830, "lon": 129.0282440 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "ramp": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480800,
+  "bounds": {
+    "minlat": 35.1146567,
+    "minlon": 129.0250331,
+    "maxlat": 35.1149322,
+    "maxlon": 129.0254724
+  },
+  "geometry": [
+    { "lat": 35.1146567, "lon": 129.0250331 },
+    { "lat": 35.1147728, "lon": 129.0252182 },
+    { "lat": 35.1149322, "lon": 129.0254724 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "ramp": "no",
+    "step_count": "98"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480801,
+  "bounds": {
+    "minlat": 35.1144062,
+    "minlon": 129.0246137,
+    "maxlat": 35.1146567,
+    "maxlon": 129.0250331
+  },
+  "geometry": [
+    { "lat": 35.1144062, "lon": 129.0246137 },
+    { "lat": 35.1145501, "lon": 129.0248547 },
+    { "lat": 35.1146567, "lon": 129.0250331 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "ramp": "no",
+    "step_count": "96"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480803,
+  "bounds": {
+    "minlat": 35.1142766,
+    "minlon": 129.0243119,
+    "maxlat": 35.1144324,
+    "maxlon": 129.0245875
+  },
+  "geometry": [
+    { "lat": 35.1142766, "lon": 129.0243119 },
+    { "lat": 35.1143380, "lon": 129.0243937 },
+    { "lat": 35.1144324, "lon": 129.0245875 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "ramp": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1334480809,
+  "bounds": {
+    "minlat": 35.1140561,
+    "minlon": 129.0240811,
+    "maxlat": 35.1141016,
+    "maxlon": 129.0242469
+  },
+  "geometry": [
+    { "lat": 35.1140929, "lon": 129.0240811 },
+    { "lat": 35.1140720, "lon": 129.0241127 },
+    { "lat": 35.1141016, "lon": 129.0241543 },
+    { "lat": 35.1140561, "lon": 129.0242469 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "ramp": "no",
+    "step_count": "46"
+  }
+},
+{
+  "type": "way",
+  "id": 1334481863,
+  "bounds": {
+    "minlat": 35.1073025,
+    "minlon": 129.0311172,
+    "maxlat": 35.1074068,
+    "maxlon": 129.0311818
+  },
+  "geometry": [
+    { "lat": 35.1073025, "lon": 129.0311818 },
+    { "lat": 35.1074068, "lon": 129.0311172 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "대청북길17번길",
+    "name:en": "Daecheongbuk-gil 17beon-gil",
+    "name:ko": "대청북길17번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1334481864,
+  "bounds": {
+    "minlat": 35.1080420,
+    "minlon": 129.0312574,
+    "maxlat": 35.1082379,
+    "maxlon": 129.0313530
+  },
+  "geometry": [
+    { "lat": 35.1080420, "lon": 129.0313530 },
+    { "lat": 35.1082379, "lon": 129.0312574 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로350번길",
+    "name:en": "Mangyang-ro 350beon-gil",
+    "name:ko": "망양로350번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1334481865,
+  "bounds": {
+    "minlat": 35.1073745,
+    "minlon": 129.0313389,
+    "maxlat": 35.1075478,
+    "maxlon": 129.0313547
+  },
+  "geometry": [
+    { "lat": 35.1073745, "lon": 129.0313504 },
+    { "lat": 35.1075063, "lon": 129.0313389 },
+    { "lat": 35.1075478, "lon": 129.0313547 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로350번길",
+    "name:en": "Mangyang-ro 350beon-gil",
+    "name:ko": "망양로350번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1334481866,
+  "bounds": {
+    "minlat": 35.1079821,
+    "minlon": 129.0309150,
+    "maxlat": 35.1080266,
+    "maxlon": 129.0309832
+  },
+  "geometry": [
+    { "lat": 35.1080266, "lon": 129.0309150 },
+    { "lat": 35.1079821, "lon": 129.0309832 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "name": "망양로350번길",
+    "name:en": "Mangyang-ro 350beon-gil",
+    "name:ko": "망양로350번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1335336742,
+  "bounds": {
+    "minlat": 35.1097027,
+    "minlon": 129.0339019,
+    "maxlat": 35.1098253,
+    "maxlon": 129.0342427
+  },
+  "geometry": [
+    { "lat": 35.1097027, "lon": 129.0339019 },
+    { "lat": 35.1098253, "lon": 129.0342427 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "name": "중구로171번길",
+    "name:en": "Junggu-ro 171beon-gil",
+    "name:ko": "중구로171번길",
+    "ramp": "no",
+    "step_count": "80"
+  }
+},
+{
+  "type": "way",
+  "id": 1335336743,
+  "bounds": {
+    "minlat": 35.1088922,
+    "minlon": 129.0312031,
+    "maxlat": 35.1094042,
+    "maxlon": 129.0318405
+  },
+  "geometry": [
+    { "lat": 35.1094042, "lon": 129.0318405 },
+    { "lat": 35.1088922, "lon": 129.0312031 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "name": "양양로328번길",
+    "ramp": "no",
+    "step_count": "134"
+  }
+},
+{
+  "type": "way",
+  "id": 1351144241,
+  "bounds": {
+    "minlat": 35.1011821,
+    "minlon": 129.0376089,
+    "maxlat": 35.1012955,
+    "maxlon": 129.0376163
+  },
+  "geometry": [
+    { "lat": 35.1012955, "lon": 129.0376089 },
+    { "lat": 35.1011821, "lon": 129.0376163 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1356392062,
+  "bounds": {
+    "minlat": 35.1635410,
+    "minlon": 129.0499336,
+    "maxlat": 35.1639985,
+    "maxlon": 129.0499650
+  },
+  "geometry": [
+    { "lat": 35.1639985, "lon": 129.0499612 },
+    { "lat": 35.1637092, "lon": 129.0499336 },
+    { "lat": 35.1635410, "lon": 129.0499650 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1356894254,
+  "bounds": {
+    "minlat": 35.1746765,
+    "minlon": 129.1190094,
+    "maxlat": 35.1748415,
+    "maxlon": 129.1192524
+  },
+  "geometry": [
+    { "lat": 35.1746765, "lon": 129.1190094 },
+    { "lat": 35.1747123, "lon": 129.1190620 },
+    { "lat": 35.1747781, "lon": 129.1191590 },
+    { "lat": 35.1748415, "lon": 129.1192524 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "lit": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1359568510,
+  "bounds": {
+    "minlat": 35.1615078,
+    "minlon": 129.0688378,
+    "maxlat": 35.1615374,
+    "maxlon": 129.0692841
+  },
+  "geometry": [
+    { "lat": 35.1615078, "lon": 129.0688378 },
+    { "lat": 35.1615374, "lon": 129.0692841 }
+  ],
+  "tags": {
+    "handrail:center": "yes",
+    "highway": "steps",
+    "name": "전포대로276번길",
+    "name:en": "Jeonpo-daero 276beon-gil",
+    "name:ko": "전포대로276번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1359568511,
+  "bounds": {
+    "minlat": 35.1622707,
+    "minlon": 129.0686844,
+    "maxlat": 35.1623503,
+    "maxlon": 129.0690675
+  },
+  "geometry": [
+    { "lat": 35.1623503, "lon": 129.0686844 },
+    { "lat": 35.1622707, "lon": 129.0690675 }
+  ],
+  "tags": {
+    "handrail:center": "yes",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1365132645,
+  "bounds": {
+    "minlat": 35.1014000,
+    "minlon": 129.1177540,
+    "maxlat": 35.1014217,
+    "maxlon": 129.1179113
+  },
+  "geometry": [
+    { "lat": 35.1014217, "lon": 129.1177540 },
+    { "lat": 35.1014000, "lon": 129.1179113 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "lit": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1365132646,
+  "bounds": {
+    "minlat": 35.1011836,
+    "minlon": 129.1177118,
+    "maxlat": 35.1012165,
+    "maxlon": 129.1179129
+  },
+  "geometry": [
+    { "lat": 35.1011836, "lon": 129.1179129 },
+    { "lat": 35.1012165, "lon": 129.1177118 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "lit": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1375601352,
+  "bounds": {
+    "minlat": 35.1646431,
+    "minlon": 129.0650030,
+    "maxlat": 35.1648334,
+    "maxlon": 129.0651140
+  },
+  "geometry": [
+    { "lat": 35.1648334, "lon": 129.0651140 },
+    { "lat": 35.1646431, "lon": 129.0650030 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1376615032,
+  "bounds": {
+    "minlat": 35.1612983,
+    "minlon": 129.0020174,
+    "maxlat": 35.1613959,
+    "maxlon": 129.0021904
+  },
+  "geometry": [
+    { "lat": 35.1612983, "lon": 129.0021904 },
+    { "lat": 35.1613630, "lon": 129.0020724 },
+    { "lat": 35.1613959, "lon": 129.0020174 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "surface": "dirt"
+  }
+},
+{
+  "type": "way",
+  "id": 1382732678,
+  "bounds": {
+    "minlat": 35.1139348,
+    "minlon": 129.0214034,
+    "maxlat": 35.1140628,
+    "maxlon": 129.0214485
+  },
+  "geometry": [
+    { "lat": 35.1139348, "lon": 129.0214485 },
+    { "lat": 35.1140628, "lon": 129.0214034 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1384166535,
+  "bounds": {
+    "minlat": 35.1002741,
+    "minlon": 129.0328654,
+    "maxlat": 35.1003372,
+    "maxlon": 129.0329054
+  },
+  "geometry": [
+    { "lat": 35.1002741, "lon": 129.0329054 },
+    { "lat": 35.1003372, "lon": 129.0328654 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1385492629,
+  "bounds": {
+    "minlat": 35.1015100,
+    "minlon": 129.0321150,
+    "maxlat": 35.1015970,
+    "maxlon": 129.0321872
+  },
+  "geometry": [
+    { "lat": 35.1015970, "lon": 129.0321150 },
+    { "lat": 35.1015100, "lon": 129.0321872 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1385492630,
+  "bounds": {
+    "minlat": 35.1014848,
+    "minlon": 129.0322883,
+    "maxlat": 35.1015371,
+    "maxlon": 129.0323217
+  },
+  "geometry": [
+    { "lat": 35.1015371, "lon": 129.0322883 },
+    { "lat": 35.1014848, "lon": 129.0323217 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1385492631,
+  "bounds": {
+    "minlat": 35.1015790,
+    "minlon": 129.0325950,
+    "maxlat": 35.1016618,
+    "maxlon": 129.0326126
+  },
+  "geometry": [
+    { "lat": 35.1016618, "lon": 129.0325950 },
+    { "lat": 35.1015790, "lon": 129.0326126 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1389276901,
+  "bounds": {
+    "minlat": 35.0717679,
+    "minlon": 129.0742433,
+    "maxlat": 35.0720280,
+    "maxlon": 129.0748317
+  },
+  "geometry": [
+    { "lat": 35.0717721, "lon": 129.0748317 },
+    { "lat": 35.0717679, "lon": 129.0747286 },
+    { "lat": 35.0717758, "lon": 129.0746384 },
+    { "lat": 35.0718233, "lon": 129.0745494 },
+    { "lat": 35.0718627, "lon": 129.0744493 },
+    { "lat": 35.0720280, "lon": 129.0742433 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1390604764,
+  "bounds": {
+    "minlat": 35.1671655,
+    "minlon": 129.0600619,
+    "maxlat": 35.1678355,
+    "maxlon": 129.0602345
+  },
+  "geometry": [
+    { "lat": 35.1678318, "lon": 129.0600619 },
+    { "lat": 35.1678355, "lon": 129.0600842 },
+    { "lat": 35.1675096, "lon": 129.0602345 },
+    { "lat": 35.1671655, "lon": 129.0600939 },
+    { "lat": 35.1671672, "lon": 129.0600699 },
+    { "lat": 35.1675107, "lon": 129.0602090 },
+    { "lat": 35.1678318, "lon": 129.0600619 }
+  ],
+  "tags": {
+    "area": "yes",
+    "area:highway": "steps",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1390604771,
+  "bounds": {
+    "minlat": 35.1667600,
+    "minlon": 129.0558942,
+    "maxlat": 35.1667745,
+    "maxlon": 129.0559882
+  },
+  "geometry": [
+    { "lat": 35.1667745, "lon": 129.0559882 },
+    { "lat": 35.1667600, "lon": 129.0558942 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "steps",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1447458150,
+  "bounds": {
+    "minlat": 35.1645462,
+    "minlon": 129.0326746,
+    "maxlat": 35.1646285,
+    "maxlon": 129.0328051
+  },
+  "geometry": [
+    { "lat": 35.1646285, "lon": 129.0328051 },
+    { "lat": 35.1645560, "lon": 129.0327349 },
+    { "lat": 35.1645960, "lon": 129.0326821 },
+    { "lat": 35.1645882, "lon": 129.0326746 },
+    { "lat": 35.1645462, "lon": 129.0327273 }
+  ],
+  "tags": {
+    "access": "yes",
+    "handrail": "yes",
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1449636065,
+  "bounds": {
+    "minlat": 35.1040809,
+    "minlon": 129.0189943,
+    "maxlat": 35.1040954,
+    "maxlon": 129.0190583
+  },
+  "geometry": [
+    { "lat": 35.1040824, "lon": 129.0189943 },
+    { "lat": 35.1040809, "lon": 129.0190579 },
+    { "lat": 35.1040938, "lon": 129.0190583 },
+    { "lat": 35.1040954, "lon": 129.0189990 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1449636070,
+  "bounds": {
+    "minlat": 35.1054531,
+    "minlon": 129.0198316,
+    "maxlat": 35.1055287,
+    "maxlon": 129.0198682
+  },
+  "geometry": [
+    { "lat": 35.1054531, "lon": 129.0198682 },
+    { "lat": 35.1055287, "lon": 129.0198682 },
+    { "lat": 35.1055287, "lon": 129.0198320 },
+    { "lat": 35.1054616, "lon": 129.0198316 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1468798809,
+  "bounds": {
+    "minlat": 35.0996878,
+    "minlon": 129.0140937,
+    "maxlat": 35.0996980,
+    "maxlon": 129.0141279
+  },
+  "geometry": [
+    { "lat": 35.0996878, "lon": 129.0141279 },
+    { "lat": 35.0996980, "lon": 129.0140937 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1470132442,
+  "bounds": {
+    "minlat": 35.1063390,
+    "minlon": 129.0191995,
+    "maxlat": 35.1064476,
+    "maxlon": 129.0192076
+  },
+  "geometry": [
+    { "lat": 35.1063390, "lon": 129.0191995 },
+    { "lat": 35.1064476, "lon": 129.0192076 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1471719688,
+  "bounds": {
+    "minlat": 35.1143802,
+    "minlon": 129.0246397,
+    "maxlat": 35.1149000,
+    "maxlon": 129.0255022
+  },
+  "geometry": [
+    { "lat": 35.1143802, "lon": 129.0246397 },
+    { "lat": 35.1145192, "lon": 129.0248853 },
+    { "lat": 35.1146276, "lon": 129.0250675 },
+    { "lat": 35.1147403, "lon": 129.0252501 },
+    { "lat": 35.1149000, "lon": 129.0255022 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1472360652,
+  "bounds": {
+    "minlat": 35.0976439,
+    "minlon": 129.0083514,
+    "maxlat": 35.0976774,
+    "maxlon": 129.0083639
+  },
+  "geometry": [
+    { "lat": 35.0976774, "lon": 129.0083514 },
+    { "lat": 35.0976439, "lon": 129.0083639 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1485919039,
+  "bounds": {
+    "minlat": 35.1168021,
+    "minlon": 129.0884873,
+    "maxlat": 35.1168182,
+    "maxlon": 129.0885262
+  },
+  "geometry": [
+    { "lat": 35.1168021, "lon": 129.0884873 },
+    { "lat": 35.1168182, "lon": 129.0885262 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1485919040,
+  "bounds": {
+    "minlat": 35.1165795,
+    "minlon": 129.0882626,
+    "maxlat": 35.1165934,
+    "maxlon": 129.0883078
+  },
+  "geometry": [
+    { "lat": 35.1165795, "lon": 129.0882626 },
+    { "lat": 35.1165934, "lon": 129.0883078 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1496938674,
+  "bounds": {
+    "minlat": 35.1003711,
+    "minlon": 129.0320728,
+    "maxlat": 35.1004603,
+    "maxlon": 129.0323083
+  },
+  "geometry": [
+    { "lat": 35.1003711, "lon": 129.0320728 },
+    { "lat": 35.1004603, "lon": 129.0323083 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1496938676,
+  "bounds": {
+    "minlat": 35.1092495,
+    "minlon": 129.0327698,
+    "maxlat": 35.1094326,
+    "maxlon": 129.0330713
+  },
+  "geometry": [
+    { "lat": 35.1094326, "lon": 129.0330713 },
+    { "lat": 35.1092495, "lon": 129.0327698 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "name": "동영로31번길",
+    "name:en": "Dongyeong-ro 31beon-gil",
+    "name:ko": "동영로31번길"
+  }
+},
+{
+  "type": "way",
+  "id": 1528460053,
+  "bounds": {
+    "minlat": 35.0879563,
+    "minlon": 129.0182690,
+    "maxlat": 35.0879936,
+    "maxlon": 129.0183821
+  },
+  "geometry": [
+    { "lat": 35.0879936, "lon": 129.0182690 },
+    { "lat": 35.0879563, "lon": 129.0183821 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1528461485,
+  "bounds": {
+    "minlat": 35.0876725,
+    "minlon": 129.0186563,
+    "maxlat": 35.0876869,
+    "maxlon": 129.0186651
+  },
+  "geometry": [
+    { "lat": 35.0876725, "lon": 129.0186563 },
+    { "lat": 35.0876869, "lon": 129.0186651 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1549585162,
+  "bounds": {
+    "minlat": 35.1373342,
+    "minlon": 129.0674122,
+    "maxlat": 35.1375128,
+    "maxlon": 129.0675302
+  },
+  "geometry": [
+    { "lat": 35.1375128, "lon": 129.0675302 },
+    { "lat": 35.1373342, "lon": 129.0674122 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1549585166,
+  "bounds": {
+    "minlat": 35.1374855,
+    "minlon": 129.0682679,
+    "maxlat": 35.1375776,
+    "maxlon": 129.0684020
+  },
+  "geometry": [
+    { "lat": 35.1374855, "lon": 129.0684020 },
+    { "lat": 35.1375776, "lon": 129.0682679 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1554540649,
+  "bounds": {
+    "minlat": 35.1159020,
+    "minlon": 129.0204515,
+    "maxlat": 35.1161004,
+    "maxlon": 129.0206604
+  },
+  "geometry": [
+    { "lat": 35.1159020, "lon": 129.0204515 },
+    { "lat": 35.1159764, "lon": 129.0205347 },
+    { "lat": 35.1161004, "lon": 129.0206604 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1554946631,
+  "bounds": {
+    "minlat": 35.1231211,
+    "minlon": 129.0434383,
+    "maxlat": 35.1231965,
+    "maxlon": 129.0436517
+  },
+  "geometry": [
+    { "lat": 35.1231965, "lon": 129.0434383 },
+    { "lat": 35.1231211, "lon": 129.0436517 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1554946641,
+  "bounds": {
+    "minlat": 35.1241121,
+    "minlon": 129.0439674,
+    "maxlat": 35.1241704,
+    "maxlon": 129.0441337
+  },
+  "geometry": [
+    { "lat": 35.1241704, "lon": 129.0439674 },
+    { "lat": 35.1241121, "lon": 129.0441337 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1559341078,
+  "bounds": {
+    "minlat": 35.1765960,
+    "minlon": 129.0276079,
+    "maxlat": 35.1767350,
+    "maxlon": 129.0277827
+  },
+  "geometry": [
+    { "lat": 35.1765960, "lon": 129.0277827 },
+    { "lat": 35.1767350, "lon": 129.0276079 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1562137894,
+  "bounds": {
+    "minlat": 35.1125013,
+    "minlon": 129.0495393,
+    "maxlat": 35.1125669,
+    "maxlon": 129.0495607
+  },
+  "geometry": [
+    { "lat": 35.1125013, "lon": 129.0495607 },
+    { "lat": 35.1125669, "lon": 129.0495393 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1562481834,
+  "bounds": {
+    "minlat": 35.1143379,
+    "minlon": 129.0458795,
+    "maxlat": 35.1143874,
+    "maxlon": 129.0460647
+  },
+  "geometry": [
+    { "lat": 35.1143874, "lon": 129.0458795 },
+    { "lat": 35.1143379, "lon": 129.0460647 }
+  ],
+  "tags": {
+    "conveying": "yes",
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1564299939,
+  "bounds": {
+    "minlat": 35.1056218,
+    "minlon": 129.0447898,
+    "maxlat": 35.1057631,
+    "maxlon": 129.0451553
+  },
+  "geometry": [
+    { "lat": 35.1056218, "lon": 129.0451553 },
+    { "lat": 35.1057211, "lon": 129.0448966 },
+    { "lat": 35.1057631, "lon": 129.0447898 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1564299941,
+  "bounds": {
+    "minlat": 35.1066802,
+    "minlon": 129.0437331,
+    "maxlat": 35.1068576,
+    "maxlon": 129.0438104
+  },
+  "geometry": [
+    { "lat": 35.1068576, "lon": 129.0437331 },
+    { "lat": 35.1066802, "lon": 129.0438104 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+},
+{
+  "type": "way",
+  "id": 1566951983,
+  "bounds": {
+    "minlat": 35.1121115,
+    "minlon": 129.0445908,
+    "maxlat": 35.1122406,
+    "maxlon": 129.0446480
+  },
+  "geometry": [
+    { "lat": 35.1121115, "lon": 129.0446480 },
+    { "lat": 35.1122406, "lon": 129.0445908 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "down"
+  }
+},
+{
+  "type": "way",
+  "id": 1566951996,
+  "bounds": {
+    "minlat": 35.1132812,
+    "minlon": 129.0489105,
+    "maxlat": 35.1132987,
+    "maxlon": 129.0489216
+  },
+  "geometry": [
+    { "lat": 35.1132812, "lon": 129.0489105 },
+    { "lat": 35.1132987, "lon": 129.0489216 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1566952022,
+  "bounds": {
+    "minlat": 35.1132753,
+    "minlon": 129.0447004,
+    "maxlat": 35.1134961,
+    "maxlon": 129.0448714
+  },
+  "geometry": [
+    { "lat": 35.1132753, "lon": 129.0447004 },
+    { "lat": 35.1134961, "lon": 129.0448714 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up"
+  }
+},
+{
+  "type": "way",
+  "id": 1566952045,
+  "bounds": {
+    "minlat": 35.1149374,
+    "minlon": 129.0460994,
+    "maxlat": 35.1149701,
+    "maxlon": 129.0462083
+  },
+  "geometry": [
+    { "lat": 35.1149701, "lon": 129.0460994 },
+    { "lat": 35.1149374, "lon": 129.0462083 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1566952047,
+  "bounds": {
+    "minlat": 35.1148548,
+    "minlon": 129.0462373,
+    "maxlat": 35.1149287,
+    "maxlon": 129.0464718
+  },
+  "geometry": [
+    { "lat": 35.1149287, "lon": 129.0462373 },
+    { "lat": 35.1148548, "lon": 129.0464718 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "incline": "up",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1569306854,
+  "bounds": {
+    "minlat": 35.1134768,
+    "minlon": 129.0485778,
+    "maxlat": 35.1135907,
+    "maxlon": 129.0486079
+  },
+  "geometry": [
+    { "lat": 35.1135907, "lon": 129.0485957 },
+    { "lat": 35.1135783, "lon": 129.0485806 },
+    { "lat": 35.1135230, "lon": 129.0486079 },
+    { "lat": 35.1135106, "lon": 129.0485778 },
+    { "lat": 35.1134768, "lon": 129.0485957 }
+  ],
+  "tags": {
+    "highway": "steps"
+  }
+}
+
+  ]
+}
