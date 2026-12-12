@@ -8,11 +8,16 @@ B = json.loads((ROOT / "results/band_coverage.json").read_text())
 J = json.loads((ROOT / "results/js_parity.json").read_text())
 X = json.loads((ROOT / "results/extra_checks.json").read_text())
 R2 = json.loads((ROOT / "results/round2.json").read_text())
+R3 = json.loads((ROOT / "results/round3.json").read_text())
 NB, PL, AV = X["held_out_by_neighbours"], X["pittsburgh_left_out"], X["plan_availability"]
 NAMES = {"B1": "Length ÷ 0.28 m tread (B1)", "B2": "Median count of training cities (B2)",
          "B3": "Length × training median steps per metre (B3)", "ours": "Flights"}
 CITY = {"boston": "Boston", "new_york": "New York", "seattle": "Seattle", "lisbon": "Lisbon", "seoul": "Seoul", "wellington": "Wellington"}
 f1 = lambda x: f"{x:.1f}"
+DOSE_H = ['Plan picks by', 'Week', 'Places', 'Dose within ±20 % (%)', 'Under 80 % (%)', 'Over 120 % (%)', 'Median share of dose']
+DOSE = [[{'counted': 'Counted steps', 'ours': 'Flights (counts hidden)', 'B3': 'Length × training rate (counts hidden)'}[m],
+         {'week1': '1 (199 steps)', 'week7_8': '7–8 (995 steps)'}[w], str(s['n']), f1(s['within20_pct']), f1(s['under80_pct']),
+         f1(s['over120_pct']), f"{s['median_ratio']:.2f}"] for m in ('counted', 'ours', 'B3') for w, s in R3['dose'][m].items()]
 def row(m, d): return [NAMES[m], str(d["n"]), f1(d["MAPE"]), f1(d["MdAPE"]), f"{d['MedAE']:.0f}", f1(d["within20"]), f"{d['total_err']:+.1f}"]
 H = ["Method", "Stairways", "Mean abs. % error", "Median abs. % error", "Median abs. error (steps)", "Within ±20 % (%)", "Sum of steps vs counted (%)"]
 def md(head, rows): return "| " + " | ".join(head) + " |\n|" + "---|" * len(head) + "\n" + "\n".join("| " + " | ".join(r) + " |" for r in rows) + "\n"
@@ -94,6 +99,11 @@ Same positions, a 10+ step stairway within 600 m counted only vs counted or fill
 When a method says a held-out stairway has 10 or more steps, how often it really does ({R2['call_10plus']['real_10plus']:,} of
 {E['held_out']['ours']['n']:,} have 10+):
 {md(['Method', 'Said 10+', 'Right (%)', 'Real 10+ found (%)'], [[NAMES[m], str(R2['call_10plus'][m]['said_10plus']), f1(R2['call_10plus'][m]['precision_pct']), f1(R2['call_10plus'][m]['recall_pct'])] for m in ('B1', 'B3', 'ours')])}
+## The plan's dose where nobody counted
+The plan card sets climbs a day from Boreham et al. 2005 (one 199-step ascent a day in week 1, five in weeks 7–8). Here every count
+in the held-out cities is hidden, the plan picks the biggest stairway within 600 m by each estimate, and the steps really climbed
+(climbs × counted steps) are compared with the target:
+{md(DOSE_H, DOSE)}
 ## The range shown in the app
 A filled stairway is shown as a range: prediction × {s['BAND'][0]:.2f} to × {s['BAND'][1]:.2f} (20th–80th percentile of
 count ÷ prediction in training-city cross-validation). On held-out cities the counted value fell inside that range for
@@ -156,6 +166,7 @@ td,th{{border:1px solid #ccc;padding:4px 8px;text-align:right}}td:first-child,th
 {ht(H, ho)}
 <h2>City of Pittsburgh's own count, Pittsburgh left out of training ({PL['n']} stairways with no count in OpenStreetMap)</h2>{ht(H, pl)}
 <p>Where a mapper and the city both counted ({P['matched_osm_tagged']} stairways), the counts were within ±20 % for {nf['within20']:.0f} %.</p>
+<h2>The plan's dose with every count hidden (target: the 2005 trial's steps a day)</h2>{ht(DOSE_H, DOSE)}
 <h2>Where nobody counted, a plan still exists</h2>{ht(['City (held out)', 'Counted 10+ stairway within 600 m (%)', 'Counted or filled (%)'], [[CITY[c], f1(v['counted_only_pct']), f1(v['counted_or_filled_pct'])] for c, v in R2['plan_possible'].items()])}
 <h2>Held-out stairways of 10+ counted steps (plan size)</h2>{ht(H, t10)}
 <h2>Held-out stairways with fewer than 3 counted neighbours ({NB['share_lt3_in_untagged']:.0f} % of what the app fills)</h2>{ht(H, lt3)}

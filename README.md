@@ -1,6 +1,6 @@
 # Flights
 
-Step counts for the public stairs near you, as a 10-minute climb.
+Step counts for the public stairs near you, as an 8-week climbing plan.
 
 **Live:** https://realcdh.github.io/flights/ · **Accuracy:** https://realcdh.github.io/flights/results.html · full tables in [results/RESULTS.md](results/RESULTS.md)
 
