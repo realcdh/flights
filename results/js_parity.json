@@ -1,5 +1,8 @@
 {
- "n": 300,
+ "stairways_js": 1076,
+ "stairways_py": 1076,
+ "missing": 0,
  "worst_rel_diff": 2.1711495802800564e-16,
+ "same_rounded_count": 1076,
  "pass": true
 }

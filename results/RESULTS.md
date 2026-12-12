@@ -56,6 +56,57 @@ the two counts were within ±20 % for 77 % of them (median gap 3.8 %). Where OSM
 
 Pittsburgh is a training city, but none of these 289 stairways had a count, so none was used in fitting.
 
+### Same check with Pittsburgh left out of training (13 training cities)
+| Method | Stairways | Mean abs. % error | Median abs. % error | Median abs. error (steps) | Within ±20 % (%) | Sum of steps vs counted (%) |
+|---|---|---|---|---|---|---|
+| Length ÷ 0.28 m tread (B1) | 289 | 336.6 | 153.2 | 75 | 4.2 | +180.0 |
+| Median count of training cities (B2) | 289 | 68.5 | 73.2 | 24 | 7.3 | -77.3 |
+| Length × training median steps per metre (B3) | 289 | 141.1 | 50.0 | 21 | 24.6 | +43.4 |
+| Flights | 289 | 89.6 | 47.6 | 19 | 16.3 | -11.9 |
+
+## What the app actually fills
+In the test, 35.7 % of counted stairways had fewer than 3 counted neighbours within 200 m,
+so the model fell back to the training-wide rate. Among the 9,690 uncounted stairways in the held-out
+cities (the ones the app fills) that share is 82.7 %. Results by group:
+
+Fewer than 3 counted neighbours:
+| Method | Stairways | Mean abs. % error | Median abs. % error | Median abs. error (steps) | Within ±20 % (%) | Sum of steps vs counted (%) |
+|---|---|---|---|---|---|---|
+| Length ÷ 0.28 m tread (B1) | 1001 | 192.4 | 107.8 | 12 | 10.1 | +128.2 |
+| Median count of training cities (B2) | 1001 | 97.3 | 64.5 | 7 | 12.3 | -47.6 |
+| Length × training median steps per metre (B3) | 1001 | 73.6 | 33.3 | 4 | 28.8 | +16.7 |
+| Flights | 1001 | 55.2 | 36.4 | 4 | 28.8 | -21.6 |
+
+3 or more counted neighbours:
+| Method | Stairways | Mean abs. % error | Median abs. % error | Median abs. error (steps) | Within ±20 % (%) | Sum of steps vs counted (%) |
+|---|---|---|---|---|---|---|
+| Length ÷ 0.28 m tread (B1) | 1801 | 163.1 | 83.3 | 8 | 16.9 | +109.2 |
+| Median count of training cities (B2) | 1801 | 99.9 | 60.7 | 6 | 12.4 | -25.2 |
+| Length × training median steps per metre (B3) | 1801 | 66.7 | 35.7 | 3 | 27.4 | +7.2 |
+| Flights | 1801 | 53.2 | 33.3 | 3 | 34.3 | -10.8 |
+
+Stairways of 10 or more counted steps (the size the plan card uses):
+| Method | Stairways | Mean abs. % error | Median abs. % error | Median abs. error (steps) | Within ±20 % (%) | Sum of steps vs counted (%) |
+|---|---|---|---|---|---|---|
+| Length ÷ 0.28 m tread (B1) | 1360 | 112.6 | 73.3 | 16 | 15.8 | +103.4 |
+| Median count of training cities (B2) | 1360 | 43.1 | 42.1 | 8 | 25.5 | -62.4 |
+| Length × training median steps per metre (B3) | 1360 | 43.0 | 31.2 | 6 | 31.9 | +4.1 |
+| Flights | 1360 | 34.8 | 31.2 | 6 | 32.8 | -26.3 |
+
+Flights mainly cuts the large errors (mean error); its median error is about the same as B3's.
+
+## How often the plan can use a counted stairway
+From every public stairway in a held-out city (a stand-in for where a user stands), the share with a counted stairway
+of 10+ steps within 600 m — the plan card then uses a counted value, not a filled one:
+| City (held out) | Positions | Counted 10+ step stairway within 600 m (%) |
+|---|---|---|
+| Boston | 1061 | 79.4 |
+| New York | 2171 | 78.9 |
+| Seattle | 2339 | 85.6 |
+| Lisbon | 3131 | 74.1 |
+| Seoul | 3074 | 22.2 |
+| Wellington | 716 | 91.2 |
+
 ## The range shown in the app
 A filled stairway is shown as a range: prediction × 0.65 to × 1.56 (20th–80th percentile of
 count ÷ prediction in training-city cross-validation). On held-out cities the counted value fell inside that range for
@@ -119,12 +170,11 @@ long `highway=steps` way. Long stairways with landings are the other failure: ab
 | Wellington | 731 | 221 | 30.2 |
 
 ## Browser model check
-The trees exported to `docs/model.js` give the same predictions as scikit-learn on 300 Boston stairways
-(largest relative difference 2.2e-16).
+`tools/check_js.js` runs the browser code itself (`docs/core.js` + `docs/model.js`) on the cached Boston file: it builds
+the stairways, neighbour rates and features and predicts all 1,076 of them. Against the Python pipeline
+the largest relative difference was 2.2e-16 and 1,076 of 1,076 rounded counts were identical.
 
-## Tried and dropped
-- Height from a 90 m elevation model (first design): too coarse for a 20-step stairway, so Flights claims step counts only
-  and shows height as a range (risers 0.10–0.18 m, ADA 504.2).
+## Dropped
+- Height from a 90 m elevation model (dropped at design time, not run): one cell is larger than a 20-step stairway, so
+  Flights claims step counts only and shows height as a range (risers 0.10–0.18 m, ADA 504.2).
 - Neighbour radii of 400 m and 800 m: no better than 200 m in training-city cross-validation (table above).
-- Straightness and width features: added after a first training-only check; changed the cross-validated mean error by
-  less than half a point.

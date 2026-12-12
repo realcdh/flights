@@ -1,6 +1,6 @@
 # Flights
 
-Public stairs near you, counted step by step, as a 10-minute climb.
+Step counts for the public stairs near you, as a 10-minute climb.
 
 **Live:** https://realcdh.github.io/flights/ · **Accuracy:** https://realcdh.github.io/flights/results.html · full tables in [results/RESULTS.md](results/RESULTS.md)
 
@@ -13,7 +13,8 @@ minutes into ascents of the biggest counted stairway nearby at 90 steps a minute
 ## Use
 Open `docs/index.html` through any static server (`python3 -m http.server -d docs`), search a place, use your location
 or click the map. Boston, New York and Seattle load from `docs/cache/`; anywhere else is fetched live from the Overpass API.
-No account, no server, no tracking.
+Nothing runs on a server of mine and nothing is tracked. A filled stairway's popup links to the OpenStreetMap editor
+so someone who climbed it can add the real count.
 
 ## Reproduce the numbers
 ```
@@ -21,8 +22,9 @@ python3 tools/fetch.py data/raw                 # 20 city boxes from the Overpas
 python3 -I tools/experiment.py .                # split by city (data/split.json), baselines, model -> results/experiment.json
 python3 -I tools/pittsburgh_check.py .          # City of Pittsburgh survey check -> results/pittsburgh_check.json
 python3 -I tools/band_coverage.py .             # how often the shown range holds the count -> results/band_coverage.json
+python3 -I tools/extra_checks.py .              # by neighbours, 10+ steps, Pittsburgh left out, plan availability
 python3 -I tools/export_model.py .              # trees -> docs/model.js, cache copies, parity reference
-node tools/check_js.js .                        # browser model == scikit-learn -> results/js_parity.json
+node tools/check_js.js .                        # browser code end to end == Python pipeline -> results/js_parity.json
 python3 -I tools/make_results.py .              # results/RESULTS.md and docs/results.html
 python3 -I tools/screens.py . <out dir>         # four screenshots with system Chrome (Playwright)
 ```

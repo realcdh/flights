@@ -12,43 +12,7 @@
   let layer = L.layerGroup().addTo(map), you = null, current = [], planLine = null;
   const $ = (id) => document.getElementById(id);
 
-  function hav(a, b) {
-    const r = Math.PI / 180, la1 = a[0] * r, la2 = b[0] * r, dla = la2 - la1, dlo = (b[1] - a[1]) * r;
-    const h = Math.sin(dla / 2) ** 2 + Math.cos(la1) * Math.cos(la2) * Math.sin(dlo / 2) ** 2;
-    return 2 * 6371008.8 * Math.asin(Math.sqrt(h));
-  }
-  function excluded(t) {
-    return ["yes", "room", "corridor"].includes(t.indoor) || ["yes", "building_passage"].includes(t.tunnel) ||
-      ["underground", "indoor"].includes(t.location) || "level" in t || ["private", "no"].includes(t.access) ||
-      ["private", "no"].includes(t.foot) || (t.conveying && t.conveying !== "no");
-  }
-  function toStairs(elements) {
-    const out = [];
-    for (const w of elements) {
-      const t = w.tags || {}, g = (w.geometry || []).map((p) => [p.lat, p.lon]);
-      if (g.length < 2 || excluded(t)) continue;
-      let L = 0; for (let i = 0; i + 1 < g.length; i++) L += hav(g[i], g[i + 1]);
-      const sc = t.step_count || "", y = /^\d+$/.test(sc) && +sc > 0 && +sc <= 2000 ? +sc : null;
-      const chord = hav(g[0], g[g.length - 1]), wd = parseFloat(t.width);
-      out.push({ id: w.id, g, L, n: g.length, y, mid: g[Math.floor(g.length / 2)], name: t.name || "",
-        incline: +("incline" in t), handrail: +(t.handrail === "yes"),
-        paved: +["concrete", "paving_stones", "asphalt", "stone", "sett", "metal", "wood"].includes(t.surface),
-        ramp: +(t.ramp === "yes"), lit: +(t.lit === "yes"), straight: L > 0 ? chord / L : 1,
-        width: /^[0-9.]+$/.test((t.width || "").trim()) && wd > 0 && wd < 50 ? wd : 0 });
-    }
-    return out;
-  }
-  function fill(stairs) {
-    const tagged = stairs.filter((s) => s.y && s.L >= 1);
-    for (const s of stairs) {
-      const nb = tagged.filter((o) => o.id !== s.id && hav(o.mid, s.mid) <= R_NB).map((o) => o.y / o.L).sort((a, b) => a - b);
-      s.nb_n = nb.length; s.nb_rate = nb.length ? nb[Math.floor((nb.length - 1) / 2)] * 0.5 + nb[Math.ceil((nb.length - 1) / 2)] * 0.5 : NaN;
-      if (s.y) { s.steps = s.y; s.lo = s.hi = s.y; s.filled = false; }
-      else { const p = FlightsModel.predict(s); s.steps = Math.max(1, Math.round(p));
-        s.lo = Math.max(1, Math.round(p * FlightsModel.BAND[0])); s.hi = Math.max(s.lo, Math.round(p * FlightsModel.BAND[1])); s.filled = true; }
-    }
-    return stairs;
-  }
+  const { hav, toStairs, fill } = FlightsCore;
   function stepsText(s) { return s.filled ? `about ${s.lo}–${s.hi} steps` : `${s.steps} steps`; }
   function draw(center, stairs) {
     layer.clearLayers(); you = center;
@@ -58,12 +22,13 @@
     for (const s of current) {
       L.polyline(s.g, s.filled ? { color: "#8a8a8a", weight: 5, dashArray: "6 6" } : { color: "#111", weight: 6 })
         .addTo(layer).bindPopup(`<b>${s.name || "Stairway"}</b><br>${stepsText(s)}${s.filled ? " (filled)" : " (counted)"}<br>` +
-          `${Math.round(s.d)} m from you · <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/way/${s.id}">OSM way ${s.id}</a>`);
+          `${Math.round(s.d)} m from you · <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/way/${s.id}">OSM way ${s.id}</a>` +
+          (s.filled ? `<br><a target="_blank" rel="noopener" href="https://www.openstreetmap.org/edit?way=${s.id}">Counted it? Add step_count on OpenStreetMap</a>` : ""));
     }
     render();
   }
   function render() {
-    const mins = +$("mins").value; $("minsv").textContent = mins;
+    const mins = +$("mins").value; $("minsv").textContent = mins; $("planmins").textContent = mins;
     const total = current.reduce((a, s) => a + s.steps, 0), counted = current.filter((s) => !s.filled).length;
     $("status").textContent = current.length
       ? `${current.length} public stairways within 1 km · ${counted} counted on site, ${current.length - counted} filled · ${total.toLocaleString()} steps in all`

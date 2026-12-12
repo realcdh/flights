@@ -50,8 +50,7 @@ for c in ("boston", "new_york", "seattle"):
 # reference predictions for the JS parity check
 test = [r for c in ("boston",) for r in E.load(c)]
 E.neighbour_rate(test, R)
-ref = [dict(id=r["id"], L=r["L"], n=r["n"], nb_n=r["nb_n"], nb_rate=None if r["nb_rate"] != r["nb_rate"] else r["nb_rate"],
-            incline=r["incline"], handrail=r["handrail"], paved=r["paved"], ramp=r["ramp"], lit=r["lit"],
-            straight=r["straight"], width=r["width"], py=float(np.exp(m.predict(np.array([E.feats(r, g)]))[0]))) for r in test[:300]]
+X = np.array([E.feats(r, g) for r in test])
+ref = [dict(id=r["id"], py=float(v)) for r, v in zip(test, np.exp(m.predict(X)))]  # every Boston stairway, end to end
 (ROOT / "results/js_parity_ref.json").write_text(json.dumps(ref))
 print("trees", len(trees), "base", base, "g", g, "R", R, "band", band)

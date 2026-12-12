@@ -6,6 +6,8 @@ E = json.loads((ROOT / "results/experiment.json").read_text())
 P = json.loads((ROOT / "results/pittsburgh_check.json").read_text())
 B = json.loads((ROOT / "results/band_coverage.json").read_text())
 J = json.loads((ROOT / "results/js_parity.json").read_text())
+X = json.loads((ROOT / "results/extra_checks.json").read_text())
+NB, PL, AV = X["held_out_by_neighbours"], X["pittsburgh_left_out"], X["plan_availability"]
 NAMES = {"B1": "Length ÷ 0.28 m tread (B1)", "B2": "Median count of training cities (B2)",
          "B3": "Length × training median steps per metre (B3)", "ours": "Flights"}
 CITY = {"boston": "Boston", "new_york": "New York", "seattle": "Seattle", "lisbon": "Lisbon", "seoul": "Seoul", "wellington": "Wellington"}
@@ -15,6 +17,11 @@ H = ["Method", "Stairways", "Mean abs. % error", "Median abs. % error", "Median 
 def md(head, rows): return "| " + " | ".join(head) + " |\n|" + "---|" * len(head) + "\n" + "\n".join("| " + " | ".join(r) + " |" for r in rows) + "\n"
 def ht(head, rows): return "<table><tr>" + "".join(f"<th>{html.escape(h)}</th>" for h in head) + "</tr>" + "".join(
     "<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in r) + "</tr>" for r in rows) + "</table>"
+lt3 = [row(m, NB["lt3"][m]) for m in ("B1", "B2", "B3", "ours")]
+ge3 = [row(m, NB["ge3"][m]) for m in ("B1", "B2", "B3", "ours")]
+t10 = [row(m, X["held_out_10plus"][m]) for m in ("B1", "B2", "B3", "ours")]
+pl = [row(m, PL[m]) for m in ("B1", "B2", "B3", "ours")]
+av = [[CITY[c], str(v["positions"]), f1(v["with_counted_10plus_within_600m_pct"])] for c, v in AV.items()]
 ho = [row(m, E["held_out"][m]) for m in ("B1", "B2", "B3", "ours")]
 cv = [row(m, E["train_cv"][m]) for m in ("B1", "B2", "B3", "ours")]
 pc = [[CITY[c], str(v["ours"]["n"]), f1(v["B1"]["MAPE"]), f1(v["B3"]["MAPE"]), f1(v["ours"]["MAPE"]), f1(v["B3"]["MdAPE"]), f1(v["ours"]["MdAPE"])] for c, v in E["per_city"].items()]
@@ -61,6 +68,25 @@ the two counts were within ±20 % for {nf['within20']:.0f} % of them (median gap
 {md(H, pg)}
 Pittsburgh is a training city, but none of these {P['matched_osm_untagged']} stairways had a count, so none was used in fitting.
 
+### Same check with Pittsburgh left out of training (13 training cities)
+{md(H, pl)}
+## What the app actually fills
+In the test, {NB['share_lt3_in_test']:.1f} % of counted stairways had fewer than 3 counted neighbours within {s['R_NB']:.0f} m,
+so the model fell back to the training-wide rate. Among the {NB['untagged_n']:,} uncounted stairways in the held-out
+cities (the ones the app fills) that share is {NB['share_lt3_in_untagged']:.1f} %. Results by group:
+
+Fewer than 3 counted neighbours:
+{md(H, lt3)}
+3 or more counted neighbours:
+{md(H, ge3)}
+Stairways of 10 or more counted steps (the size the plan card uses):
+{md(H, t10)}
+Flights mainly cuts the large errors (mean error); its median error is about the same as B3's.
+
+## How often the plan can use a counted stairway
+From every public stairway in a held-out city (a stand-in for where a user stands), the share with a counted stairway
+of 10+ steps within 600 m — the plan card then uses a counted value, not a filled one:
+{md(['City (held out)', 'Positions', 'Counted 10+ step stairway within 600 m (%)'], av)}
 ## The range shown in the app
 A filled stairway is shown as a range: prediction × {s['BAND'][0]:.2f} to × {s['BAND'][1]:.2f} (20th–80th percentile of
 count ÷ prediction in training-city cross-validation). On held-out cities the counted value fell inside that range for
@@ -79,15 +105,14 @@ long `highway=steps` way. Long stairways with landings are the other failure: ab
 ## Coverage of counted stairways by city
 {md(['City', 'Public stairways', 'Counted', 'Counted %'], cov)}
 ## Browser model check
-The trees exported to `docs/model.js` give the same predictions as scikit-learn on {J['n']} Boston stairways
-(largest relative difference {J['worst_rel_diff']:.1e}).
+`tools/check_js.js` runs the browser code itself (`docs/core.js` + `docs/model.js`) on the cached Boston file: it builds
+the stairways, neighbour rates and features and predicts all {J['stairways_js']:,} of them. Against the Python pipeline
+the largest relative difference was {J['worst_rel_diff']:.1e} and {J['same_rounded_count']:,} of {J['stairways_py']:,} rounded counts were identical.
 
-## Tried and dropped
-- Height from a 90 m elevation model (first design): too coarse for a 20-step stairway, so Flights claims step counts only
-  and shows height as a range (risers 0.10–0.18 m, ADA 504.2).
+## Dropped
+- Height from a 90 m elevation model (dropped at design time, not run): one cell is larger than a 20-step stairway, so
+  Flights claims step counts only and shows height as a range (risers 0.10–0.18 m, ADA 504.2).
 - Neighbour radii of 400 m and 800 m: no better than 200 m in training-city cross-validation (table above).
-- Straightness and width features: added after a first training-only check; changed the cross-validated mean error by
-  less than half a point.
 """
 (ROOT / "results/RESULTS.md").write_text(text)
 page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -121,6 +146,9 @@ td,th{{border:1px solid #ccc;padding:4px 8px;text-align:right}}td:first-child,th
 {ht(H, ho)}
 <h2>City of Pittsburgh's own count, on stairways with no count in OpenStreetMap ({P['matched_osm_untagged']})</h2>{ht(H, pg)}
 <p>Where a mapper and the city both counted ({P['matched_osm_tagged']} stairways), the counts were within ±20 % for {nf['within20']:.0f} %.</p>
+<h2>Same check, Pittsburgh left out of training</h2>{ht(H, pl)}
+<h2>Held-out stairways of 10+ counted steps (plan size)</h2>{ht(H, t10)}
+<h2>Held-out stairways with fewer than 3 counted neighbours ({NB['share_lt3_in_untagged']:.0f} % of what the app fills)</h2>{ht(H, lt3)}
 <h2>Per held-out city</h2>{ht(pch, pc)}
 <h2>By size</h2>{ht(bsh, bs)}
 <p>The range shown for a filled stairway held the counted value for {B['held_out_inside_pct']:.0f} % of held-out stairways.</p>
